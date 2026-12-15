@@ -1,0 +1,11 @@
+# RECORD_TYPE <TAB> UnblendedCost (USD). Aqui aparecen los AHORROS/descuentos (tab Savings) en negativo
+# period=2026-11 start=2026-11-01 end_exclusive=2026-12-01 profile=org generated=2026-12-15T18:22:19Z
+
+Bundled Discount                    -0.0642160786
+Credit                              -0.32
+FlatRateSubscription                1832.3147372
+Other                               19166.66
+Solution Provider Program Discount  -2863.7697960929
+Support                             304.8371033287
+Tax                                 0
+Usage                               35592.6256751954

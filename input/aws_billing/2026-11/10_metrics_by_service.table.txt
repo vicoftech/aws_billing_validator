@@ -1,0 +1,53 @@
+# SERVICE <TAB> UnblendedCost <TAB> NetUnblendedCost <TAB> AmortizedCost <TAB> NetAmortizedCost (referencia)
+# period=2026-11 start=2026-11-01 end_exclusive=2026-12-01 profile=org generated=2026-12-15T18:22:19Z
+
+AWS Backup                                                         0.0000427998     0.0000428001     0.0000427998     0.0000428001
+AWS CloudFormation                                                 0                0                0                0
+AWS CloudShell                                                     0.0000022676     0.0000022675     0.0000022676     0.0000022675
+AWS CloudTrail                                                     184.161161552    184.161161552    184.161161552    184.161161552
+AWS Config                                                         808.49232        808.49232        808.49232        808.49232
+AWS Cost Explorer                                                  0.4324           0.4324           0.4324           0.4324
+AWS Direct Connect                                                 4154.2784        4154.2784        4154.2784        4154.2784
+AWS Glue                                                           30.1707365696    30.1707365696    30.1707365696    30.1707365696
+AWS Identity and Access Management Access Analyzer                 161.92           161.92           161.92           161.92
+AWS Key Management Service                                         23.7310865118    23.7310865898    23.7310865118    23.7310865898
+AWS Lambda                                                         0.0000992169     0.0000992168     0.0000992169     0.0000992168
+AWS Secrets Manager                                                115.2185720066   115.2185586679   115.2185720066   115.2185586679
+AWS Security Hub                                                   0                0                0                0
+AWS Step Functions                                                 0                0                0                0
+AWS Support (Business)                                             283.4985060957   283.4985060957   283.4985060957   283.4985060957
+AWS Transfer Family                                                794.88           794.88           794.88           794.88
+AWS WAF                                                            187.2709227232   187.270923259    187.2709227232   187.270923259
+AWS X-Ray                                                          1.133555         1.133555         1.133555         1.133555
+Amazon API Gateway                                                 0.0280529404     0.0280529401     0.0280529404     0.0280529401
+Amazon Bedrock                                                     1.0005228528     1.0005228528     1.0005228528     1.0005228528
+Amazon Bedrock AgentCore                                           5.5922029581     5.5922029584     5.5922029581     5.5922029584
+Amazon CloudFront                                                  0.156528553      0.1565285574     0.156528553      0.1565285574
+Amazon Cognito                                                     0                0                0                0
+Amazon DynamoDB                                                    0.070135625      0.070135625      0.070135625      0.070135625
+Amazon EC2 Container Registry (ECR)                                14.0279493769    14.0279495029    14.0279493769    14.0279495029
+Amazon ElastiCache                                                 477.5904         477.5904         477.5904         477.5904
+EC2 - Other                                                        1363.5631964518  1363.5631982563  1363.5631964518  1363.5631982563
+Amazon Elastic Compute Cloud - Compute                             9166.2438239374  9166.2438239098  9166.2438239374  9166.2438239098
+Amazon Elastic Container Service for Kubernetes                    493.22979464     493.22979464     493.22979464     493.22979464
+Amazon Elastic File System                                         0.000404352      0.00040428       0.000404352      0.00040428
+Amazon Elastic Load Balancing                                      253.1105021099   253.1105021053   253.1105021099   253.1105021053
+Amazon Inspector                                                   27.3759930715    27.3759930716    27.3759930715    27.3759930716
+Amazon Kinesis                                                     26.496           26.496           26.496           26.496
+Amazon QuickSight                                                  78.429992535     78.429992673     78.429992535     78.429992673
+Amazon Relational Database Service                                 1892.5194022312  1892.519402151   1892.5194022312  1892.519402151
+Amazon Route 53                                                    2912.9125271235  2912.9125271252  2912.9125271235  2912.9125271252
+Amazon Simple Email Service                                        13.9686517943    13.968651867     13.9686517943    13.968651867
+Amazon Simple Notification Service                                 0.7219897071     0.7219896931     0.7219897071     0.7219896931
+Amazon Simple Queue Service                                        3.4936151256     3.4936151072     3.4936151256     3.4936151072
+Amazon Simple Storage Service                                      729.6814971756   729.6814896853   729.6814971756   729.6814896853
+Amazon Virtual Private Cloud                                       2737.3169165079  2737.3169164877  2737.3169165079  2737.3169164877
+AmazonCloudWatch                                                   4700.3935625564  4700.3935625604  4700.3935625564  4700.3935625604
+Claude Haiku 4.5 (Amazon Bedrock Edition)                          7.8893936        7.8893936        7.8893936        7.8893936
+Claude Sonnet 4.6 (Amazon Bedrock Edition)                         60.2644152       60.2644152       60.2644152       60.2644152
+CloudWatch Events                                                  0.00055016       0.00055016       0.00055016       0.00055016
+CodeBuild                                                          0.14812          0.14812          0.14812          0.14812
+Fortinet FortiGate VM Next-Generation Firewall | Network Security  1468.8           1468.8           1468.8           1468.8
+Kiro                                                               1685.409558224   1685.409558224   1685.409558224   1685.409558224
+Oracle Database@AWS                                                19166.66         19166.66         19166.66         19166.66
+Tax                                                                0                0                0                0

@@ -1,0 +1,970 @@
+# SERVICE <TAB> USAGE_TYPE <TAB> UnblendedCost (USD). Detalle fino (Oracle@AWS, Direct Connect, etc.)
+# period=2026-11 start=2026-11-01 end_exclusive=2026-12-01 profile=org generated=2026-12-15T18:22:19Z
+AWS Backup	USE1-WarmStorage-ByteHrs-EFS	0.0000427998
+AWS CloudFormation	USE1-Resource-Operation-Count	0
+AWS CloudShell	DataTransfer-In-Bytes	0
+AWS CloudShell	DataTransfer-Out-Bytes	0
+AWS CloudShell	DataTransfer-Regional-Bytes	0.0000018438
+AWS CloudShell	USE1-CloudShell-Standard	0
+AWS CloudShell	USE1-DataTransfer-xAZ-In-Bytes	0
+AWS CloudShell	USE1-DataTransfer-xAZ-Out-Bytes	0
+AWS CloudShell	USE1-EU-AWS-In-Bytes	0
+AWS CloudShell	USE1-EU-AWS-Out-Bytes	0.0000000943
+AWS CloudShell	USE1-SAE1-AWS-In-Bytes	0
+AWS CloudShell	USE1-SAE1-AWS-Out-Bytes	0.0000000951
+AWS CloudShell	USE1-USE2-AWS-In-Bytes	0
+AWS CloudShell	USE1-USE2-AWS-Out-Bytes	0.0000000476
+AWS CloudShell	USE1-USW1-AWS-In-Bytes	0
+AWS CloudShell	USE1-USW1-AWS-Out-Bytes	0.0000000934
+AWS CloudShell	USE1-USW2-AWS-In-Bytes	0
+AWS CloudShell	USE1-USW2-AWS-Out-Bytes	0.0000000934
+AWS CloudTrail	APN1-FreeEventsRecorded	0
+AWS CloudTrail	APN1-PaidEventsRecorded	7.3095472
+AWS CloudTrail	APN2-FreeEventsRecorded	0
+AWS CloudTrail	APN2-PaidEventsRecorded	7.2551936
+AWS CloudTrail	APN3-FreeEventsRecorded	0
+AWS CloudTrail	APN3-PaidEventsRecorded	6.1266664
+AWS CloudTrail	APS1-FreeEventsRecorded	0
+AWS CloudTrail	APS1-PaidEventsRecorded	7.3087192
+AWS CloudTrail	APS2-FreeEventsRecorded	0
+AWS CloudTrail	APS2-PaidEventsRecorded	7.3103384
+AWS CloudTrail	APS3-FreeEventsRecorded	0
+AWS CloudTrail	APS3-PaidEventsRecorded	7.32044
+AWS CloudTrail	CAN1-FreeEventsRecorded	0
+AWS CloudTrail	CAN1-PaidEventsRecorded	7.256776
+AWS CloudTrail	EU-FreeEventsRecorded	0
+AWS CloudTrail	EU-PaidEventsRecorded	9.6610672
+AWS CloudTrail	EUC1-FreeEventsRecorded	0
+AWS CloudTrail	EUC1-PaidEventsRecorded	7.3130432
+AWS CloudTrail	EUN1-FreeEventsRecorded	0
+AWS CloudTrail	EUN1-PaidEventsRecorded	6.9291272
+AWS CloudTrail	EUW2-FreeEventsRecorded	0
+AWS CloudTrail	EUW2-PaidEventsRecorded	7.355952
+AWS CloudTrail	EUW3-FreeEventsRecorded	0
+AWS CloudTrail	EUW3-PaidEventsRecorded	7.1325576
+AWS CloudTrail	SAE1-DataEventsRecorded	0.13290044
+AWS CloudTrail	SAE1-EventsAnalyzed-AggregatedEvents	0.039870132
+AWS CloudTrail	SAE1-FreeEventsRecorded	0
+AWS CloudTrail	SAE1-PaidEventsRecorded	8.6470064
+AWS CloudTrail	USE1-DataEventsRecorded	14.8903426
+AWS CloudTrail	USE1-EventsAnalyzed-AggregatedEvents	4.46710278
+AWS CloudTrail	USE1-FreeEventsRecorded	0
+AWS CloudTrail	USE1-PaidEventsRecorded	42.0168968
+AWS CloudTrail	USE2-FreeEventsRecorded	0
+AWS CloudTrail	USE2-PaidEventsRecorded	8.0499264
+AWS CloudTrail	USW1-FreeEventsRecorded	0
+AWS CloudTrail	USW1-PaidEventsRecorded	7.6706104
+AWS CloudTrail	USW2-FreeEventsRecorded	0
+AWS CloudTrail	USW2-PaidEventsRecorded	9.9670776
+AWS Config	ConfigurationItemRecorded	808.01208
+AWS Config	EU-ConfigurationItemRecorded	0.10212
+AWS Config	SAE1-ConfigurationItemRecorded	0.10212
+AWS Config	USE2-ConfigurationItemRecorded	0.07176
+AWS Config	USW1-ConfigurationItemRecorded	0.10212
+AWS Config	USW2-ConfigurationItemRecorded	0.10212
+AWS Cost Explorer	USE1-APIRequest	0.4324
+AWS Direct Connect	USE1-EqDC2-FlatRatePortUsage:10G-Tier1	4154.2784
+AWS Glue	APN1-Catalog-Request	0
+AWS Glue	APN2-Catalog-Request	0
+AWS Glue	APN3-Catalog-Request	0
+AWS Glue	APS1-Catalog-Request	0
+AWS Glue	APS2-Catalog-Request	0
+AWS Glue	APS3-Catalog-Request	0
+AWS Glue	CAN1-Catalog-Request	0
+AWS Glue	EU-Catalog-Request	0
+AWS Glue	EUC1-Catalog-Request	0
+AWS Glue	EUN1-Catalog-Request	0
+AWS Glue	EUW2-Catalog-Request	0
+AWS Glue	EUW3-Catalog-Request	0
+AWS Glue	SAE1-Catalog-Request	0
+AWS Glue	USE1-Catalog-Request	0
+AWS Glue	USE1-Catalog-Storage	0
+AWS Glue	USE1-Crawler-DPU-Hour	30.1707365696
+AWS Glue	USE2-Catalog-Request	0
+AWS Glue	USW1-Catalog-Request	0
+AWS Glue	USW2-Catalog-Request	0
+AWS Identity and Access Management Access Analyzer	USE1-AccessFinding-Monitored-IAM-Resources	161.92
+AWS Key Management Service	ap-northeast-1-KMS-Requests	0.0535992
+AWS Key Management Service	ap-northeast-2-KMS-Requests	0.05382
+AWS Key Management Service	ap-northeast-3-KMS-Requests	0.05414568
+AWS Key Management Service	ap-south-1-KMS-Requests	0.05447688
+AWS Key Management Service	ap-southeast-1-KMS-Requests	0.05392212
+AWS Key Management Service	ap-southeast-2-KMS-Requests	0.05398008
+AWS Key Management Service	ca-central-1-KMS-Requests	0.0539304
+AWS Key Management Service	eu-central-1-KMS-Requests	0.05398008
+AWS Key Management Service	eu-north-1-KMS-Requests	0.0546066
+AWS Key Management Service	eu-west-1-KMS-Requests	0.07097892
+AWS Key Management Service	eu-west-2-KMS-Requests	0.0534888
+AWS Key Management Service	eu-west-3-KMS-Requests	0.05382
+AWS Key Management Service	sa-east-1-KMS-Requests	0.07005156
+AWS Key Management Service	us-east-1-KMS-Keys	21.5701610718
+AWS Key Management Service	us-east-1-KMS-Requests	1.217436
+AWS Key Management Service	us-east-1-KMS-Requests-Asymmetric	0.0035742
+AWS Key Management Service	us-east-2-KMS-Requests	0.06469164
+AWS Key Management Service	us-west-1-KMS-Requests	0.07018404
+AWS Key Management Service	us-west-2-KMS-Requests	0.07023924
+AWS Lambda	DataTransfer-In-Bytes	0
+AWS Lambda	DataTransfer-Out-Bytes	0.0000992169
+AWS Lambda	Lambda-GB-Second	0
+AWS Lambda	Request	0
+AWS Lambda	USE1-CloudFront-In-Bytes	0
+AWS Lambda	USE1-CloudFront-Out-Bytes	0
+AWS Secrets Manager	APN1-AWSSecretsManagerAPIRequest	0.0025162
+AWS Secrets Manager	APN2-AWSSecretsManagerAPIRequest	0.0025162
+AWS Secrets Manager	APN3-AWSSecretsManagerAPIRequest	0.0025162
+AWS Secrets Manager	APS1-AWSSecretsManagerAPIRequest	0.0025162
+AWS Secrets Manager	APS2-AWSSecretsManagerAPIRequest	0.0025162
+AWS Secrets Manager	APS3-AWSSecretsManagerAPIRequest	0.0025162
+AWS Secrets Manager	CAN1-AWSSecretsManagerAPIRequest	0.0025162
+AWS Secrets Manager	EU-AWSSecretsManager-APIRequests	0.042964
+AWS Secrets Manager	EUC1-AWSSecretsManagerAPIRequest	0.0025162
+AWS Secrets Manager	EUN1-AWSSecretsManagerAPIRequest	0.002553
+AWS Secrets Manager	EUW2-AWSSecretsManagerAPIRequest	0.0025162
+AWS Secrets Manager	EUW3-AWSSecretsManagerAPIRequest	0.0025162
+AWS Secrets Manager	SAE1-AWSSecretsManagerAPIRequest	0.0429548
+AWS Secrets Manager	USE1-AWSSecretsManager-Secrets	113.6554460066
+AWS Secrets Manager	USE1-AWSSecretsManagerAPIRequest	1.3500954
+AWS Secrets Manager	USE2-AWSSecretsManagerAPIRequest	0.0134872
+AWS Secrets Manager	USW1-AWSSecretsManagerAPIRequest	0.0429548
+AWS Secrets Manager	USW2-AWSSecretsManagerAPIRequest	0.0429548
+AWS Security Hub	USE1-OtherProduct:FreeFindingsIngestion-FreeTrial	0
+AWS Security Hub	USE1-OtherProduct:PaidFindingsIngestion	0
+AWS Security Hub	USE1-SecurityHubProduct:FreeFindingsIngestion	0
+AWS Step Functions	DataTransfer-In-Bytes	0
+AWS Step Functions	DataTransfer-Out-Bytes	0
+AWS Support (Business)	Dollar	283.4985060957
+AWS Transfer Family	USE1-ProtocolHours	794.88
+AWS WAF	Global-AMR-AntiDDoS	92.00000016
+AWS WAF	Global-AMR-AntiDDoS-Request	0.019219674
+AWS WAF	Global-RequestV2-Tier1	0.093116328
+AWS WAF	Global-RuleV2	56.3192921211
+AWS WAF	Global-WebACLV2	38.8392944401
+AWS X-Ray	USE1-XRay-TracesStored	1.133555
+Amazon API Gateway	DataTransfer-Out-Bytes	0.0021696604
+Amazon API Gateway	USE1-ApiGatewayHttpRequest	0.00608672
+Amazon API Gateway	USE1-ApiGatewayRequest	0.01979656
+Amazon Bedrock	USE1-NovaPro-input-tokens	0.828690368
+Amazon Bedrock	USE1-NovaPro-output-tokens	0.15077696
+Amazon Bedrock	USE1-TitanEmbeddingV2-Text-input-tokens	0.0210555248
+Amazon Bedrock AgentCore	DataTransfer-Regional-Bytes	0.0079906116
+Amazon Bedrock AgentCore	USE1-CloudFront-In-Bytes	0
+Amazon Bedrock AgentCore	USE1-CloudFront-Out-Bytes	0
+Amazon Bedrock AgentCore	USE1-DataTransfer-xAZ-Out-Bytes	0
+Amazon Bedrock AgentCore	USE1-Runtime:Consumption-based:Memory	5.117141563
+Amazon Bedrock AgentCore	USE1-Runtime:Consumption-based:vCPU	0.4670707835
+Amazon CloudFront	AP-DataTransfer-Out-Bytes	0
+Amazon CloudFront	AP-DataTransfer-Out-OBytes	0.0000022697
+Amazon CloudFront	AP-Requests-HTTP-Proxy	0
+Amazon CloudFront	AP-Requests-Tier1	0
+Amazon CloudFront	AU-DataTransfer-Out-Bytes	0
+Amazon CloudFront	AU-Requests-Tier1	0
+Amazon CloudFront	AU-Requests-Tier2-HTTPS	0
+Amazon CloudFront	CA-DataTransfer-Out-Bytes	0
+Amazon CloudFront	CA-DataTransfer-Out-OBytes	0.0000006573
+Amazon CloudFront	CA-Requests-HTTP-Proxy	0
+Amazon CloudFront	CA-Requests-HTTPS-Proxy	0
+Amazon CloudFront	CA-Requests-Tier1	0
+Amazon CloudFront	CA-Requests-Tier2-HTTPS	0
+Amazon CloudFront	EU-DataTransfer-Out-Bytes	0
+Amazon CloudFront	EU-DataTransfer-Out-OBytes	0.0001418848
+Amazon CloudFront	EU-Requests-HTTP-Proxy	0
+Amazon CloudFront	EU-Requests-HTTPS-Proxy	0
+Amazon CloudFront	EU-Requests-Tier1	0
+Amazon CloudFront	EU-Requests-Tier2-HTTPS	0
+Amazon CloudFront	Executions-CloudFrontFunctions	0
+Amazon CloudFront	IN-DataTransfer-Out-Bytes	0
+Amazon CloudFront	IN-Requests-Tier1	0
+Amazon CloudFront	IN-Requests-Tier2-HTTPS	0
+Amazon CloudFront	Invalidations	0
+Amazon CloudFront	JP-DataTransfer-Out-Bytes	0
+Amazon CloudFront	JP-DataTransfer-Out-OBytes	0.0000000661
+Amazon CloudFront	JP-Requests-HTTPS-Proxy	0
+Amazon CloudFront	JP-Requests-Tier1	0
+Amazon CloudFront	JP-Requests-Tier2-HTTPS	0
+Amazon CloudFront	ME-DataTransfer-Out-Bytes	0
+Amazon CloudFront	ME-Requests-Tier1	0
+Amazon CloudFront	SA-DataTransfer-Out-Bytes	0
+Amazon CloudFront	SA-DataTransfer-Out-OBytes	0.1556855374
+Amazon CloudFront	SA-Requests-HTTP-Proxy	0
+Amazon CloudFront	SA-Requests-HTTPS-Proxy	0
+Amazon CloudFront	SA-Requests-Tier1	0
+Amazon CloudFront	SA-Requests-Tier2-HTTPS	0
+Amazon CloudFront	US-DataTransfer-Out-Bytes	0
+Amazon CloudFront	US-DataTransfer-Out-OBytes	0.0006981377
+Amazon CloudFront	US-Requests-HTTP-Proxy	0
+Amazon CloudFront	US-Requests-HTTPS-Proxy	0
+Amazon CloudFront	US-Requests-Tier1	0
+Amazon CloudFront	US-Requests-Tier2-HTTPS	0
+Amazon CloudFront	ZA-DataTransfer-Out-Bytes	0
+Amazon CloudFront	ZA-Requests-Tier1	0
+Amazon Cognito	USE1-CognitoEssentialsMAU	0
+Amazon DynamoDB	ReadRequestUnits	0.0119163
+Amazon DynamoDB	TimedStorage-ByteHrs	0
+Amazon DynamoDB	WriteRequestUnits	0.058219325
+Amazon EC2 Container Registry (ECR)	DataTransfer-Out-Bytes	0.1009620075
+Amazon EC2 Container Registry (ECR)	TimedStorage-ByteHrs	13.9269873694
+Amazon ElastiCache	NodeUsage:cache.r7g.large	290.1312
+Amazon ElastiCache	NodeUsage:cache.t3.medium	90.0864
+Amazon ElastiCache	NodeUsage:cache.t3.micro	11.2608
+Amazon ElastiCache	NodeUsage:cache.t4g.medium	86.112
+EC2 - Other	CPUCredits:t3	44.346752824
+EC2 - Other	DataTransfer-In-Bytes	0
+EC2 - Other	DataTransfer-Out-Bytes	0.0000010069
+EC2 - Other	DataTransfer-Regional-Bytes	224.3845960701
+EC2 - Other	EBS:SnapshotUsage	55.5607696834
+EC2 - Other	EBS:VolumeP-IOPS.gp3	36.800000028
+EC2 - Other	EBS:VolumeP-Throughput.gp3	58.879999872
+EC2 - Other	EBS:VolumeUsage.gp2	106.6399338137
+EC2 - Other	EBS:VolumeUsage.gp3	648.7706601153
+EC2 - Other	EBSOptimized:c6in.xlarge	0
+EC2 - Other	NatGateway-Bytes	66.3900327332
+EC2 - Other	NatGateway-Hours	89.424
+EC2 - Other	RegionalNatGateway-Hours	29.808
+EC2 - Other	USE1-AFS1-AWS-In-Bytes	0
+EC2 - Other	USE1-APE1-AWS-In-Bytes	0
+EC2 - Other	USE1-APE2-AWS-In-Bytes	0
+EC2 - Other	USE1-APN1-AWS-In-Bytes	0
+EC2 - Other	USE1-APN1-AWS-Out-Bytes	0.0000000012
+EC2 - Other	USE1-APN2-AWS-In-Bytes	0
+EC2 - Other	USE1-APN3-AWS-In-Bytes	0
+EC2 - Other	USE1-APS1-AWS-In-Bytes	0
+EC2 - Other	USE1-APS1-AWS-Out-Bytes	0.000000014
+EC2 - Other	USE1-APS2-AWS-In-Bytes	0
+EC2 - Other	USE1-APS3-AWS-In-Bytes	0
+EC2 - Other	USE1-APS3-AWS-Out-Bytes	0.000000011
+EC2 - Other	USE1-APS4-AWS-In-Bytes	0
+EC2 - Other	USE1-APS5-AWS-In-Bytes	0
+EC2 - Other	USE1-APS5-AWS-Out-Bytes	0.0000000021
+EC2 - Other	USE1-APS8-AWS-In-Bytes	0
+EC2 - Other	USE1-APS9-AWS-In-Bytes	0
+EC2 - Other	USE1-CAN1-AWS-In-Bytes	0
+EC2 - Other	USE1-CAN1-AWS-Out-Bytes	0.0000000219
+EC2 - Other	USE1-CCU1-AWS-In-Bytes	0
+EC2 - Other	USE1-CCU1-AWS-Out-Bytes	0.0000000028
+EC2 - Other	USE1-CloudFront-In-Bytes	0
+EC2 - Other	USE1-DataTransfer-xAZ-In-Bytes	0
+EC2 - Other	USE1-DataTransfer-xAZ-Out-Bytes	0
+EC2 - Other	USE1-EU-AWS-In-Bytes	0
+EC2 - Other	USE1-EU-AWS-Out-Bytes	0.0005636759
+EC2 - Other	USE1-EUC1-AWS-In-Bytes	0
+EC2 - Other	USE1-EUC1-AWS-Out-Bytes	0.0000000661
+EC2 - Other	USE1-EUN1-AWS-In-Bytes	0
+EC2 - Other	USE1-EUN1-AWS-Out-Bytes	0.0000000107
+EC2 - Other	USE1-EUS1-AWS-In-Bytes	0
+EC2 - Other	USE1-EUS1-AWS-Out-Bytes	0.000000009
+EC2 - Other	USE1-EUW2-AWS-In-Bytes	0
+EC2 - Other	USE1-EUW3-AWS-In-Bytes	0
+EC2 - Other	USE1-EUW3-AWS-Out-Bytes	0.0000000028
+EC2 - Other	USE1-HNL1-AWS-In-Bytes	0
+EC2 - Other	USE1-LOS1-AWS-In-Bytes	0
+EC2 - Other	USE1-LOS1-AWS-Out-Bytes	0.0000000028
+EC2 - Other	USE1-PHX1-AWS-In-Bytes	0
+EC2 - Other	USE1-PHX1-AWS-Out-Bytes	0
+EC2 - Other	USE1-RegionalNatGateway-Bytes	0.0000013976
+EC2 - Other	USE1-SAE1-AWS-In-Bytes	0
+EC2 - Other	USE1-SEA1-AWS-In-Bytes	0
+EC2 - Other	USE1-SEA1-AWS-Out-Bytes	0
+EC2 - Other	USE1-UGW1-AWS-In-Bytes	0
+EC2 - Other	USE1-USE2-AWS-In-Bytes	0
+EC2 - Other	USE1-USE2-AWS-Out-Bytes	0.0054136384
+EC2 - Other	USE1-USW1-AWS-In-Bytes	0
+EC2 - Other	USE1-USW1-AWS-Out-Bytes	0.0000005617
+EC2 - Other	USE1-USW2-AWS-In-Bytes	0
+EC2 - Other	USE1-USW2-AWS-Out-Bytes	0.0016534052
+EC2 - Other	USW1-EBS:SnapshotUsage	0.431137695
+EC2 - Other	USW1-EBS:VolumeUsage.gp3	2.119679787
+Amazon Elastic Compute Cloud - Compute	BoxUsage:c6a.2xlarge	1229.3616328684
+Amazon Elastic Compute Cloud - Compute	BoxUsage:c6a.large	298.079847089
+Amazon Elastic Compute Cloud - Compute	BoxUsage:c6a.xlarge	1720.9804777394
+Amazon Elastic Compute Cloud - Compute	BoxUsage:c6in.xlarge	300.46464
+Amazon Elastic Compute Cloud - Compute	BoxUsage:c7a.8xlarge	783.8471730431
+Amazon Elastic Compute Cloud - Compute	BoxUsage:c7a.medium	4.6364147976
+Amazon Elastic Compute Cloud - Compute	BoxUsage:c7i-flex.large	48.2457324076
+Amazon Elastic Compute Cloud - Compute	BoxUsage:c7i-flex.xlarge	0.0543880571
+Amazon Elastic Compute Cloud - Compute	BoxUsage:c8i-flex.4xlarge	247.823466203
+Amazon Elastic Compute Cloud - Compute	BoxUsage:c8in.8xlarge	0.7734180175
+Amazon Elastic Compute Cloud - Compute	BoxUsage:m5a.xlarge	17.4470148278
+Amazon Elastic Compute Cloud - Compute	BoxUsage:m6a.2xlarge	33.7453938847
+Amazon Elastic Compute Cloud - Compute	BoxUsage:m6a.8xlarge	0.6083477361
+Amazon Elastic Compute Cloud - Compute	BoxUsage:m6a.xlarge	440.4990467221
+Amazon Elastic Compute Cloud - Compute	BoxUsage:m7a.8xlarge	0.6545717144
+Amazon Elastic Compute Cloud - Compute	BoxUsage:m8azn.3xlarge	324.6189435414
+Amazon Elastic Compute Cloud - Compute	BoxUsage:t3.large	874.2875663344
+Amazon Elastic Compute Cloud - Compute	BoxUsage:t3.micro	6.88896
+Amazon Elastic Compute Cloud - Compute	DataTransfer-In-Bytes	0
+Amazon Elastic Compute Cloud - Compute	DataTransfer-Out-Bytes	3.0319564039
+Amazon Elastic Compute Cloud - Compute	HostBoxUsage:mac2.metal	0
+Amazon Elastic Compute Cloud - Compute	HostUsage:mac2	1721.044
+Amazon Elastic Compute Cloud - Compute	SpotUsage:c4.2xlarge	4.4883819775
+Amazon Elastic Compute Cloud - Compute	SpotUsage:c4.xlarge	1.3195914502
+Amazon Elastic Compute Cloud - Compute	SpotUsage:c5.2xlarge	20.241841971
+Amazon Elastic Compute Cloud - Compute	SpotUsage:c5.xlarge	19.3164958872
+Amazon Elastic Compute Cloud - Compute	SpotUsage:c5a.2xlarge	17.139329325
+Amazon Elastic Compute Cloud - Compute	SpotUsage:c5a.xlarge	81.5820647607
+Amazon Elastic Compute Cloud - Compute	SpotUsage:c5d.xlarge	0.373711435
+Amazon Elastic Compute Cloud - Compute	SpotUsage:c5n.xlarge	0.4783003493
+Amazon Elastic Compute Cloud - Compute	SpotUsage:c6a.2xlarge	0.0119483955
+Amazon Elastic Compute Cloud - Compute	SpotUsage:c6a.large	0.5537077526
+Amazon Elastic Compute Cloud - Compute	SpotUsage:c6a.xlarge	4.9728546034
+Amazon Elastic Compute Cloud - Compute	SpotUsage:c6i.2xlarge	0.7344405583
+Amazon Elastic Compute Cloud - Compute	SpotUsage:c6i.xlarge	2.1257809835
+Amazon Elastic Compute Cloud - Compute	SpotUsage:c7a.large	0.5156522972
+Amazon Elastic Compute Cloud - Compute	SpotUsage:c7a.xlarge	2.6559465453
+Amazon Elastic Compute Cloud - Compute	SpotUsage:c7i-flex.2xlarge	207.3640098967
+Amazon Elastic Compute Cloud - Compute	SpotUsage:c7i-flex.large	11.9398448247
+Amazon Elastic Compute Cloud - Compute	SpotUsage:c7i-flex.xlarge	408.312986318
+Amazon Elastic Compute Cloud - Compute	SpotUsage:c7i.large	0.0359204799
+Amazon Elastic Compute Cloud - Compute	SpotUsage:c7i.xlarge	1.6551600428
+Amazon Elastic Compute Cloud - Compute	SpotUsage:c8i-flex.2xlarge	197.1477759096
+Amazon Elastic Compute Cloud - Compute	SpotUsage:c8i-flex.large	0.9389624803
+Amazon Elastic Compute Cloud - Compute	SpotUsage:c8i-flex.xlarge	21.1210545563
+Amazon Elastic Compute Cloud - Compute	SpotUsage:c8i.large	0.0090047409
+Amazon Elastic Compute Cloud - Compute	SpotUsage:c8i.xlarge	4.1224782335
+Amazon Elastic Compute Cloud - Compute	SpotUsage:c8ib.large	0.0005167437
+Amazon Elastic Compute Cloud - Compute	SpotUsage:c8id.xlarge	1.140635619
+Amazon Elastic Compute Cloud - Compute	SpotUsage:c8in.large	2.6257144166
+Amazon Elastic Compute Cloud - Compute	SpotUsage:c8ine.2xlarge	8.7908116703
+Amazon Elastic Compute Cloud - Compute	SpotUsage:c8ine.xlarge	2.8576092733
+Amazon Elastic Compute Cloud - Compute	SpotUsage:m4.4xlarge	0.1728699261
+Amazon Elastic Compute Cloud - Compute	SpotUsage:m5.2xlarge	4.40414147
+Amazon Elastic Compute Cloud - Compute	SpotUsage:m5.xlarge	2.4336807061
+Amazon Elastic Compute Cloud - Compute	SpotUsage:m6a.2xlarge	0.4404793514
+Amazon Elastic Compute Cloud - Compute	SpotUsage:m6a.large	0.232556846
+Amazon Elastic Compute Cloud - Compute	SpotUsage:m6a.xlarge	8.5260508264
+Amazon Elastic Compute Cloud - Compute	SpotUsage:m6i.2xlarge	0.2105228728
+Amazon Elastic Compute Cloud - Compute	SpotUsage:m6i.xlarge	1.1277504446
+Amazon Elastic Compute Cloud - Compute	SpotUsage:m7a.xlarge	8.1865562317
+Amazon Elastic Compute Cloud - Compute	SpotUsage:m7i-flex.2xlarge	13.2732074742
+Amazon Elastic Compute Cloud - Compute	SpotUsage:m7i-flex.large	0.4416987203
+Amazon Elastic Compute Cloud - Compute	SpotUsage:m7i-flex.xlarge	21.221881851
+Amazon Elastic Compute Cloud - Compute	SpotUsage:m7i.xlarge	13.0118295195
+Amazon Elastic Compute Cloud - Compute	SpotUsage:m8a.xlarge	0.0856039689
+Amazon Elastic Compute Cloud - Compute	SpotUsage:m8i-flex.xlarge	0.01109888
+Amazon Elastic Compute Cloud - Compute	SpotUsage:m8i.xlarge	4.9059845452
+Amazon Elastic Compute Cloud - Compute	SpotUsage:m8ib.large	0.2892692065
+Amazon Elastic Compute Cloud - Compute	SpotUsage:m8id.xlarge	1.0920814807
+Amazon Elastic Compute Cloud - Compute	SpotUsage:m8ine.large	0.5497662117
+Amazon Elastic Compute Cloud - Compute	SpotUsage:r4.xlarge	0.3432112963
+Amazon Elastic Compute Cloud - Compute	SpotUsage:r5.2xlarge	2.490732915
+Amazon Elastic Compute Cloud - Compute	SpotUsage:r6a.2xlarge	0.025720594
+Amazon Elastic Compute Cloud - Compute	SpotUsage:r7a.xlarge	0.0997625622
+Amazon Elastic Compute Cloud - Compute	SpotUsage:r7i.xlarge	0.15514305
+Amazon Elastic Compute Cloud - Compute	USE1-CloudFront-In-Bytes	0
+Amazon Elastic Compute Cloud - Compute	USE1-CloudFront-Out-Bytes	0
+Amazon Elastic Compute Cloud - Compute	USE1-USE2-AWS-In-Bytes	0
+Amazon Elastic Compute Cloud - Compute	USE1-USE2-AWS-Out-Bytes	0.0000014879
+Amazon Elastic Compute Cloud - Compute	USE1-USW1-AWS-In-Bytes	0
+Amazon Elastic Compute Cloud - Compute	USE1-USW1-AWS-Out-Bytes	0.0983354777
+Amazon Elastic Compute Cloud - Compute	USE1-USW2-AWS-In-Bytes	0
+Amazon Elastic Compute Cloud - Compute	USE1-USW2-AWS-Out-Bytes	0.7483611364
+Amazon Elastic Container Service for Kubernetes	USE1-AmazonEKS-Hours:perCluster	493.22979464
+Amazon Elastic File System	USE1-TimedStorage-ByteHrs	0.000404352
+Amazon Elastic Load Balancing	DataTransfer-Regional-Bytes	21.1871491373
+Amazon Elastic Load Balancing	LCUUsage	13.3313529726
+Amazon Elastic Load Balancing	LoadBalancerUsage	218.592
+Amazon Inspector	USE1-EC2-free-metering	0
+Amazon Inspector	USE1-ECR-free-metering	0
+Amazon Inspector	USE1-Lambda-Code-Scanning	3.338496
+Amazon Inspector	USE1-Lambda-Code-free-metering	0
+Amazon Inspector	USE1-Lambda-Standard-Scanning	2.3806970715
+Amazon Inspector	USE1-Lambda-Standard-free-metering	0
+Amazon Inspector	USE1-container-image-initial-scan	18.3816
+Amazon Inspector	USE1-container-image-re-scan	3.2752
+Amazon Kinesis	OnDemand-StreamHour	26.496
+Amazon QuickSight	QS-User-Enterprise-Annual	33.12
+Amazon QuickSight	QS-User-Enterprise-Month	44.159999904
+Amazon QuickSight	USE1-QuickSuite-Index	1.149992631
+Amazon Relational Database Service	Aurora:BackupUsage	0.3874896504
+Amazon Relational Database Service	Aurora:StorageIOUsage	15.313712432
+Amazon Relational Database Service	Aurora:StorageUsage	0.3196775514
+Amazon Relational Database Service	DataTransfer-In-Bytes	0
+Amazon Relational Database Service	DataTransfer-Out-Bytes	0.001074931
+Amazon Relational Database Service	InstanceUsage:db.r6i.xl	926.0352
+Amazon Relational Database Service	InstanceUsage:db.t4g.large	488.8846086354
+Amazon Relational Database Service	Multi-AZUsage:db.r6g.large	298.08
+Amazon Relational Database Service	RDS:ChargedBackupUsage	0.5655867495
+Amazon Relational Database Service	RDS:GP2-Storage	158.699999622
+Amazon Relational Database Service	RDS:Multi-AZ-GP3-Storage	4.232000016
+Amazon Relational Database Service	USE1-APS3-AWS-In-Bytes	0
+Amazon Relational Database Service	USE1-APS3-AWS-Out-Bytes	0.0000000034
+Amazon Relational Database Service	USE1-DataTransfer-xAZ-In-Bytes	0
+Amazon Relational Database Service	USE1-DataTransfer-xAZ-Out-Bytes	0
+Amazon Relational Database Service	USE1-MNL1-AWS-In-Bytes	0
+Amazon Relational Database Service	USE1-MNL1-AWS-Out-Bytes	0.0000000145
+Amazon Relational Database Service	USE1-USE2-AWS-In-Bytes	0
+Amazon Relational Database Service	USE1-USE2-AWS-Out-Bytes	0.0000011039
+Amazon Relational Database Service	USE1-USW1-AWS-In-Bytes	0
+Amazon Relational Database Service	USE1-USW1-AWS-Out-Bytes	0.0000515082
+Amazon Relational Database Service	USE1-USW2-AWS-In-Bytes	0
+Amazon Relational Database Service	USE1-USW2-AWS-Out-Bytes	0.0000000135
+Amazon Route 53	AFR-Queries	0.005798208
+Amazon Route 53	DNS-Queries	1.884701696
+Amazon Route 53	HostedZone	12.972
+Amazon Route 53	Intra-AWS-DNS-Queries	0
+Amazon Route 53	USE1-DNS-Queries	0.231643488
+Amazon Route 53	USE1-ResolverNetworkInterface	2897.8183837315
+Amazon Simple Email Service	DIP-Managed-Acc-Sub-Hours	13.79999862
+Amazon Simple Email Service	DataTransfer-Out-Bytes	0.0008360383
+Amazon Simple Email Service	Recipients-EC2	0.148948
+Amazon Simple Email Service	Recipients-Validation	0.0142692
+Amazon Simple Email Service	USE1-Tenant-Count	0.004599936
+Amazon Simple Notification Service	APN1-Requests-Tier1	0
+Amazon Simple Notification Service	APN2-Requests-Tier1	0
+Amazon Simple Notification Service	APN3-Requests-Tier1	0
+Amazon Simple Notification Service	APS1-Requests-Tier1	0
+Amazon Simple Notification Service	APS2-Requests-Tier1	0
+Amazon Simple Notification Service	APS3-Requests-Tier1	0
+Amazon Simple Notification Service	CAN1-Requests-Tier1	0
+Amazon Simple Notification Service	DataTransfer-In-Bytes	0
+Amazon Simple Notification Service	DataTransfer-Out-Bytes	0.0000472564
+Amazon Simple Notification Service	DeliveryAttempts-SMTP	0
+Amazon Simple Notification Service	EU-DataTransfer-In-Bytes	0
+Amazon Simple Notification Service	EU-DataTransfer-Out-Bytes	0.0000409592
+Amazon Simple Notification Service	EU-Requests-Tier1	0
+Amazon Simple Notification Service	EUC1-Requests-Tier1	0
+Amazon Simple Notification Service	EUN1-Requests-Tier1	0
+Amazon Simple Notification Service	EUW2-Requests-Tier1	0
+Amazon Simple Notification Service	EUW3-Requests-Tier1	0
+Amazon Simple Notification Service	Requests-Tier1	0.72184948
+Amazon Simple Notification Service	SAE1-DataTransfer-In-Bytes	0
+Amazon Simple Notification Service	SAE1-DataTransfer-Out-Bytes	0
+Amazon Simple Notification Service	SAE1-DeliveryAttempts-SQS	0
+Amazon Simple Notification Service	SAE1-Requests-Tier1	0
+Amazon Simple Notification Service	USE2-DataTransfer-In-Bytes	0
+Amazon Simple Notification Service	USE2-DataTransfer-Out-Bytes	0.0000110523
+Amazon Simple Notification Service	USE2-Requests-Tier1	0
+Amazon Simple Notification Service	USW1-DataTransfer-In-Bytes	0
+Amazon Simple Notification Service	USW1-DataTransfer-Out-Bytes	0.0000409592
+Amazon Simple Notification Service	USW1-Requests-Tier1	0
+Amazon Simple Notification Service	USW2-DataTransfer-In-Bytes	0
+Amazon Simple Notification Service	USW2-Requests-Tier1	0
+Amazon Simple Queue Service	APN1-Requests-Tier1	0.000187312
+Amazon Simple Queue Service	APN2-Requests-Tier1	0.000187312
+Amazon Simple Queue Service	APN3-Requests-Tier1	0.000187312
+Amazon Simple Queue Service	APS1-Requests-Tier1	0.000187312
+Amazon Simple Queue Service	APS2-Requests-Tier1	0.000187312
+Amazon Simple Queue Service	APS3-Requests-Tier1	0.000187312
+Amazon Simple Queue Service	CAN1-Requests-Tier1	0.000187312
+Amazon Simple Queue Service	DataTransfer-In-Bytes	0
+Amazon Simple Queue Service	DataTransfer-Out-Bytes	0.0624243416
+Amazon Simple Queue Service	EU-Requests-Tier1	0.003426448
+Amazon Simple Queue Service	EUC1-Requests-Tier1	0.000187312
+Amazon Simple Queue Service	EUN1-Requests-Tier1	0.000189888
+Amazon Simple Queue Service	EUW2-Requests-Tier1	0.000187312
+Amazon Simple Queue Service	EUW3-Requests-Tier1	0.000187312
+Amazon Simple Queue Service	Requests-RBP	3.31771688
+Amazon Simple Queue Service	SAE1-DataTransfer-Out-Bytes	0
+Amazon Simple Queue Service	SAE1-Requests-Tier1	0.099881824
+Amazon Simple Queue Service	USE2-Requests-Tier1	0.001265552
+Amazon Simple Queue Service	USW1-Requests-Tier1	0.003426448
+Amazon Simple Queue Service	USW2-Requests-Tier1	0.003410624
+Amazon Simple Storage Service	APN1-Requests-Tier1	0.043248648
+Amazon Simple Storage Service	APN1-USW2-AWS-Out-Bytes	0.000179424
+Amazon Simple Storage Service	APN2-Requests-Tier1	0.04139172
+Amazon Simple Storage Service	APN2-USW2-AWS-Out-Bytes	0.000159488
+Amazon Simple Storage Service	APN3-Requests-Tier1	0.043399988
+Amazon Simple Storage Service	APN3-USW2-AWS-Out-Bytes	0.0001854171
+Amazon Simple Storage Service	APS1-Requests-Tier1	0.0459862
+Amazon Simple Storage Service	APS1-USW2-AWS-Out-Bytes	0.000179424
+Amazon Simple Storage Service	APS2-Requests-Tier1	0.05111106
+Amazon Simple Storage Service	APS2-USW2-AWS-Out-Bytes	0.0002135909
+Amazon Simple Storage Service	APS3-Requests-Tier1	0.0460046
+Amazon Simple Storage Service	APS3-USW2-AWS-Out-Bytes	0.0001714496
+Amazon Simple Storage Service	CAN1-Requests-Tier1	0.05061012
+Amazon Simple Storage Service	CAN1-USW2-AWS-Out-Bytes	0.0000408615
+Amazon Simple Storage Service	DataTransfer-In-Bytes	0
+Amazon Simple Storage Service	DataTransfer-Out-Bytes	0.6228577031
+Amazon Simple Storage Service	EU-Requests-Tier1	0.0606556
+Amazon Simple Storage Service	EU-Requests-Tier2	0.00028704
+Amazon Simple Storage Service	EU-USW2-AWS-Out-Bytes	0.0000408615
+Amazon Simple Storage Service	EU-Vectors-Request-Tier1	0.0000506
+Amazon Simple Storage Service	EUC1-Requests-Tier1	0.04970484
+Amazon Simple Storage Service	EUC1-USW2-AWS-Out-Bytes	0.0000411002
+Amazon Simple Storage Service	EUN1-Requests-Tier1	0.0465566
+Amazon Simple Storage Service	EUN1-USW2-AWS-Out-Bytes	0.0000440676
+Amazon Simple Storage Service	EUW2-Requests-Tier1	0.048764876
+Amazon Simple Storage Service	EUW2-USW2-AWS-Out-Bytes	0.0000409638
+Amazon Simple Storage Service	EUW3-Requests-Tier1	0.04917446
+Amazon Simple Storage Service	EUW3-USW2-AWS-Out-Bytes	0.0000438289
+Amazon Simple Storage Service	Global-Bucket-Hrs-FreeTier	0
+Amazon Simple Storage Service	Requests-Annotation-Tier1	0.0000092
+Amazon Simple Storage Service	Requests-Tier1	35.6260248
+Amazon Simple Storage Service	Requests-Tier2	1.604745328
+Amazon Simple Storage Service	Requests-Tier3	0.146464
+Amazon Simple Storage Service	SAE1-APN1-AWS-In-Bytes	0
+Amazon Simple Storage Service	SAE1-APN2-AWS-In-Bytes	0
+Amazon Simple Storage Service	SAE1-APN3-AWS-In-Bytes	0
+Amazon Simple Storage Service	SAE1-APS1-AWS-In-Bytes	0
+Amazon Simple Storage Service	SAE1-APS2-AWS-In-Bytes	0
+Amazon Simple Storage Service	SAE1-APS3-AWS-In-Bytes	0
+Amazon Simple Storage Service	SAE1-CAN1-AWS-In-Bytes	0
+Amazon Simple Storage Service	SAE1-EU-AWS-In-Bytes	0
+Amazon Simple Storage Service	SAE1-EUC1-AWS-In-Bytes	0
+Amazon Simple Storage Service	SAE1-EUN1-AWS-In-Bytes	0
+Amazon Simple Storage Service	SAE1-EUW2-AWS-In-Bytes	0
+Amazon Simple Storage Service	SAE1-EUW3-AWS-In-Bytes	0
+Amazon Simple Storage Service	SAE1-Requests-Tier1	1.01509856
+Amazon Simple Storage Service	SAE1-Requests-Tier2	0.0070072352
+Amazon Simple Storage Service	SAE1-TimedStorage-ByteHrs	0.2896260938
+Amazon Simple Storage Service	SAE1-USE1-AWS-In-Bytes	0
+Amazon Simple Storage Service	SAE1-USE1-AWS-Out-Bytes	0.0000680318
+Amazon Simple Storage Service	SAE1-USE2-AWS-In-Bytes	0
+Amazon Simple Storage Service	SAE1-USW1-AWS-In-Bytes	0
+Amazon Simple Storage Service	SAE1-USW2-AWS-In-Bytes	0
+Amazon Simple Storage Service	SAE1-USW2-AWS-Out-Bytes	0.0006964251
+Amazon Simple Storage Service	TagStorage-TagHrs	0.0015064708
+Amazon Simple Storage Service	TimedStorage-ByteHrs	327.2953978865
+Amazon Simple Storage Service	TimedStorage-GDA-ByteHrs	357.532232836
+Amazon Simple Storage Service	TimedStorage-GIR-ByteHrs	3.933800304
+Amazon Simple Storage Service	TimedStorage-SIA-ByteHrs	0.001529802
+Amazon Simple Storage Service	USE1-APN1-AWS-In-Bytes	0
+Amazon Simple Storage Service	USE1-APN1-AWS-Out-Bytes	0.0002251444
+Amazon Simple Storage Service	USE1-APN2-AWS-In-Bytes	0
+Amazon Simple Storage Service	USE1-APN2-AWS-Out-Bytes	0.0002251176
+Amazon Simple Storage Service	USE1-APN3-AWS-In-Bytes	0
+Amazon Simple Storage Service	USE1-APN3-AWS-Out-Bytes	0.000225177
+Amazon Simple Storage Service	USE1-APS1-AWS-In-Bytes	0
+Amazon Simple Storage Service	USE1-APS1-AWS-Out-Bytes	0.0002251732
+Amazon Simple Storage Service	USE1-APS2-AWS-In-Bytes	0
+Amazon Simple Storage Service	USE1-APS2-AWS-Out-Bytes	0.0002251339
+Amazon Simple Storage Service	USE1-APS3-AWS-In-Bytes	0
+Amazon Simple Storage Service	USE1-APS3-AWS-Out-Bytes	0.0002251552
+Amazon Simple Storage Service	USE1-CAN1-AWS-In-Bytes	0
+Amazon Simple Storage Service	USE1-CAN1-AWS-Out-Bytes	0.0002251867
+Amazon Simple Storage Service	USE1-CloudFront-Out-Bytes	0
+Amazon Simple Storage Service	USE1-EU-AWS-In-Bytes	0
+Amazon Simple Storage Service	USE1-EU-AWS-Out-Bytes	0.0002702655
+Amazon Simple Storage Service	USE1-EUC1-AWS-In-Bytes	0
+Amazon Simple Storage Service	USE1-EUC1-AWS-Out-Bytes	0.0002251721
+Amazon Simple Storage Service	USE1-EUN1-AWS-In-Bytes	0
+Amazon Simple Storage Service	USE1-EUN1-AWS-Out-Bytes	0.0002250328
+Amazon Simple Storage Service	USE1-EUW2-AWS-In-Bytes	0
+Amazon Simple Storage Service	USE1-EUW2-AWS-Out-Bytes	0.0002251252
+Amazon Simple Storage Service	USE1-EUW3-AWS-In-Bytes	0
+Amazon Simple Storage Service	USE1-EUW3-AWS-Out-Bytes	0.0002251552
+Amazon Simple Storage Service	USE1-SAE1-AWS-In-Bytes	0
+Amazon Simple Storage Service	USE1-SAE1-AWS-Out-Bytes	0.0002747192
+Amazon Simple Storage Service	USE1-StorageLensFreeTier-ObjCount	0
+Amazon Simple Storage Service	USE1-USE2-AWS-In-Bytes	0
+Amazon Simple Storage Service	USE1-USE2-AWS-Out-Bytes	0.0001370054
+Amazon Simple Storage Service	USE1-USW1-AWS-In-Bytes	0
+Amazon Simple Storage Service	USE1-USW1-AWS-Out-Bytes	0.0002730678
+Amazon Simple Storage Service	USE1-USW2-AWS-In-Bytes	0
+Amazon Simple Storage Service	USE1-USW2-AWS-Out-Bytes	0.8123283982
+Amazon Simple Storage Service	USE2-DataTransfer-In-Bytes	0
+Amazon Simple Storage Service	USE2-DataTransfer-Out-Bytes	0
+Amazon Simple Storage Service	USE2-Requests-Tier1	0.0606786
+Amazon Simple Storage Service	USE2-Requests-Tier2	0.000289616
+Amazon Simple Storage Service	USE2-TimedStorage-ByteHrs	0.000000042
+Amazon Simple Storage Service	USE2-USW2-AWS-Out-Bytes	0.0000408956
+Amazon Simple Storage Service	USE2-Vectors-Request-Tier1	0.0001012
+Amazon Simple Storage Service	USW1-Requests-Tier1	0.06646816
+Amazon Simple Storage Service	USW1-Requests-Tier2	0.000315744
+Amazon Simple Storage Service	USW1-USW2-AWS-Out-Bytes	0.0000408615
+Amazon Simple Storage Service	USW1-Vectors-Request-Tier1	0.00011592
+Amazon Simple Storage Service	USW2-Requests-Tier1	0.0812728
+Amazon Simple Storage Service	USW2-Requests-Tier2	0.00028704
+Amazon Simple Storage Service	USW2-USE1-AWS-Out-Bytes	0.0000056097
+Amazon Simple Storage Service	USW2-Vectors-Request-Tier1	0.0001012
+Amazon Simple Storage Service	Vectors-Request-Tier1	0.0006578
+Amazon Simple Storage Service	Vectors-TimedStorage-ByteHrs	0.000010152
+Amazon Virtual Private Cloud	DataTransfer-In-Bytes	0
+Amazon Virtual Private Cloud	DataTransfer-Out-Bytes	0.2709776955
+Amazon Virtual Private Cloud	DataTransfer-Regional-Bytes	0.000000007
+Amazon Virtual Private Cloud	USE1-APE2-AWS-In-Bytes	0
+Amazon Virtual Private Cloud	USE1-APE2-AWS-Out-Bytes	0.0000000006
+Amazon Virtual Private Cloud	USE1-APN2-AWS-In-Bytes	0
+Amazon Virtual Private Cloud	USE1-APN2-AWS-Out-Bytes	0.0000000056
+Amazon Virtual Private Cloud	USE1-APS1-AWS-In-Bytes	0
+Amazon Virtual Private Cloud	USE1-APS1-AWS-Out-Bytes	0.0000000028
+Amazon Virtual Private Cloud	USE1-APS2-AWS-In-Bytes	0
+Amazon Virtual Private Cloud	USE1-APS2-AWS-Out-Bytes	0.0000000034
+Amazon Virtual Private Cloud	USE1-APS3-AWS-In-Bytes	0
+Amazon Virtual Private Cloud	USE1-APS3-AWS-Out-Bytes	0.000000014
+Amazon Virtual Private Cloud	USE1-Analysis-Runs	0.92
+Amazon Virtual Private Cloud	USE1-BUE1-AWS-In-Bytes	0
+Amazon Virtual Private Cloud	USE1-BUE1-AWS-Out-Bytes	0
+Amazon Virtual Private Cloud	USE1-DataTransfer-xAZ-In-Bytes	0
+Amazon Virtual Private Cloud	USE1-DataTransfer-xAZ-Out-Bytes	0
+Amazon Virtual Private Cloud	USE1-EUC1-AWS-In-Bytes	0
+Amazon Virtual Private Cloud	USE1-EUC1-AWS-Out-Bytes	0.0000000028
+Amazon Virtual Private Cloud	USE1-EUS1-AWS-In-Bytes	0
+Amazon Virtual Private Cloud	USE1-EUS1-AWS-Out-Bytes	0.0000000257
+Amazon Virtual Private Cloud	USE1-EUW2-AWS-In-Bytes	0
+Amazon Virtual Private Cloud	USE1-EUW2-AWS-Out-Bytes	0.0000000028
+Amazon Virtual Private Cloud	USE1-IAH1-AWS-In-Bytes	0
+Amazon Virtual Private Cloud	USE1-IAH1-AWS-Out-Bytes	0
+Amazon Virtual Private Cloud	USE1-OdbPeering-In-Bytes	0.0000000174
+Amazon Virtual Private Cloud	USE1-OdbPeering-Out-Bytes	0.0000000174
+Amazon Virtual Private Cloud	USE1-PublicIPv4:IdleAddress	19.8732828894
+Amazon Virtual Private Cloud	USE1-PublicIPv4:InUseAddress	69.4107685046
+Amazon Virtual Private Cloud	USE1-QRO1-AWS-In-Bytes	0
+Amazon Virtual Private Cloud	USE1-QRO1-AWS-Out-Bytes	0
+Amazon Virtual Private Cloud	USE1-SCL1-AWS-In-Bytes	0
+Amazon Virtual Private Cloud	USE1-SCL1-AWS-Out-Bytes	0
+Amazon Virtual Private Cloud	USE1-TransitGateway-Bytes	74.3716511219
+Amazon Virtual Private Cloud	USE1-TransitGateway-Hours	680.34
+Amazon Virtual Private Cloud	USE1-USW1-AWS-In-Bytes	0
+Amazon Virtual Private Cloud	USE1-USW1-AWS-Out-Bytes	0.000000001
+Amazon Virtual Private Cloud	USE1-USW2-AWS-In-Bytes	0
+Amazon Virtual Private Cloud	USE1-USW2-AWS-Out-Bytes	0.0000000056
+Amazon Virtual Private Cloud	USE1-VPCLattice-DataProcessing-Bytes	0.061134582
+Amazon Virtual Private Cloud	USE1-VPCLattice-RequestCount-Free	0
+Amazon Virtual Private Cloud	USE1-VPCLattice-Service-Hourly	16.56
+Amazon Virtual Private Cloud	USE1-VPN-large-Usage-Hours:ipsec.1	59.064
+Amazon Virtual Private Cloud	USE1-VpcEndpoint-Bytes	51.2056298948
+Amazon Virtual Private Cloud	USE1-VpcEndpoint-GWLBE-Bytes	6.9968642105
+Amazon Virtual Private Cloud	USE1-VpcEndpoint-GWLBE-Hours	19.872
+Amazon Virtual Private Cloud	USE1-VpcEndpoint-Hours	1605.1148
+Amazon Virtual Private Cloud	USE1-VpcResource-ODB-Consumer-Bytes	0.7758075031
+Amazon Virtual Private Cloud	VPN-Usage-Hours:ipsec.1	132.48
+AmazonCloudWatch	CW:AlarmMonitorUsage	0.3379718318
+AmazonCloudWatch	CW:GMD-Metrics	0.0448684
+AmazonCloudWatch	CW:MetricMonitorUsage	567.8328166261
+AmazonCloudWatch	CW:Requests	0
+AmazonCloudWatch	DashboardsUsageHour-Basic	0
+AmazonCloudWatch	USE1-Application-Signals	5.19826266
+AmazonCloudWatch	USE1-CW:ObservationUsage	930.901054148
+AmazonCloudWatch	USE1-DataProcessing-Bytes	2280.272451437
+AmazonCloudWatch	USE1-DataScanned-Bytes	26.0646422017
+AmazonCloudWatch	USE1-S3-Egress-Bytes	0
+AmazonCloudWatch	USE1-TimedStorage-ByteHrs	19.6193296126
+AmazonCloudWatch	USE1-VendedLog-Bytes	869.8967770731
+AmazonCloudWatch	USE1-VendedLog-Bytes-CFLogs	0.0000000012
+AmazonCloudWatch	USE1-VendedLog-Bytes-WAFLogs	0.2253885649
+AmazonCloudWatch	USW1-CW:Requests	0
+Claude Haiku 4.5 (Amazon Bedrock Edition)	USE1-MP:USE1_InputTokenCount-Units	6.1693841
+Claude Haiku 4.5 (Amazon Bedrock Edition)	USE1-MP:USE1_OutputTokenCount-Units	1.7200095
+Claude Sonnet 4.6 (Amazon Bedrock Edition)	USE1-MP:USE1_InputTokenCount-Units	26.0250672
+Claude Sonnet 4.6 (Amazon Bedrock Edition)	USE1-MP:USE1_OutputTokenCount-Units	34.239348
+CloudWatch Events	USE1-Event-64K-Chunks	0.00037076
+CloudWatch Events	USE2-DataTransfer-In-Bytes	0
+CloudWatch Events	USE2-Event-64K-Chunks	0.0001794
+CodeBuild	USE1-Build-Min:ARM:g1.medium	0.14812
+Fortinet FortiGate VM Next-Generation Firewall | Network Security	SoftwareUsage:c6in.xlarge	1468.8
+Kiro	USE1-KiroEnterprise-Credits	0
+Kiro	USE1-KiroEnterprise-Pro	224.630877056
+Kiro	USE1-KiroEnterprise-ProMax	459.68
+Kiro	USE1-KiroEnterprise-ProPlus	1001.098681168
+Oracle Database@AWS	Global-SoftwareUsage-Contracts	19166.66
+Oracle Database@AWS	MP:Usage-Units	0
+Oracle Database@AWS	USE2-MP:Usage-Units	0
+Tax	AFR-Queries	0
+Tax	AP-DataTransfer-Out-OBytes	0
+Tax	APN1-AWSSecretsManagerAPIRequest	0
+Tax	APN1-PaidEventsRecorded	0
+Tax	APN1-Requests-Tier1	0
+Tax	APN1-USW2-AWS-Out-Bytes	0
+Tax	APN2-AWSSecretsManagerAPIRequest	0
+Tax	APN2-PaidEventsRecorded	0
+Tax	APN2-Requests-Tier1	0
+Tax	APN2-USW2-AWS-Out-Bytes	0
+Tax	APN3-AWSSecretsManagerAPIRequest	0
+Tax	APN3-PaidEventsRecorded	0
+Tax	APN3-Requests-Tier1	0
+Tax	APN3-USW2-AWS-Out-Bytes	0
+Tax	APS1-AWSSecretsManagerAPIRequest	0
+Tax	APS1-PaidEventsRecorded	0
+Tax	APS1-Requests-Tier1	0
+Tax	APS1-USW2-AWS-Out-Bytes	0
+Tax	APS2-AWSSecretsManagerAPIRequest	0
+Tax	APS2-PaidEventsRecorded	0
+Tax	APS2-Requests-Tier1	0
+Tax	APS2-USW2-AWS-Out-Bytes	0
+Tax	APS3-AWSSecretsManagerAPIRequest	0
+Tax	APS3-PaidEventsRecorded	0
+Tax	APS3-Requests-Tier1	0
+Tax	APS3-USW2-AWS-Out-Bytes	0
+Tax	Aurora:BackupUsage	0
+Tax	Aurora:StorageIOUsage	0
+Tax	Aurora:StorageUsage	0
+Tax	BoxUsage:c6a.2xlarge	0
+Tax	BoxUsage:c6a.large	0
+Tax	BoxUsage:c6a.xlarge	0
+Tax	BoxUsage:c6in.xlarge	0
+Tax	BoxUsage:c7a.8xlarge	0
+Tax	BoxUsage:c7a.medium	0
+Tax	BoxUsage:c7i-flex.large	0
+Tax	BoxUsage:c7i-flex.xlarge	0
+Tax	BoxUsage:c8i-flex.4xlarge	0
+Tax	BoxUsage:c8in.8xlarge	0
+Tax	BoxUsage:m5a.xlarge	0
+Tax	BoxUsage:m6a.2xlarge	0
+Tax	BoxUsage:m6a.8xlarge	0
+Tax	BoxUsage:m6a.xlarge	0
+Tax	BoxUsage:m7a.8xlarge	0
+Tax	BoxUsage:m8azn.3xlarge	0
+Tax	BoxUsage:t3.large	0
+Tax	BoxUsage:t3.micro	0
+Tax	CA-DataTransfer-Out-OBytes	0
+Tax	CAN1-AWSSecretsManagerAPIRequest	0
+Tax	CAN1-PaidEventsRecorded	0
+Tax	CAN1-Requests-Tier1	0
+Tax	CAN1-USW2-AWS-Out-Bytes	0
+Tax	CPUCredits:t3	0
+Tax	CW:AlarmMonitorUsage	0
+Tax	CW:GMD-Metrics	0
+Tax	CW:MetricMonitorUsage	0
+Tax	ConfigurationItemRecorded	0
+Tax	DIP-Managed-Acc-Sub-Hours	0
+Tax	DNS-Queries	0
+Tax	DataTransfer-Out-Bytes	0
+Tax	DataTransfer-Regional-Bytes	0
+Tax	Dollar	0
+Tax	EBS:SnapshotUsage	0
+Tax	EBS:VolumeP-IOPS.gp3	0
+Tax	EBS:VolumeP-Throughput.gp3	0
+Tax	EBS:VolumeUsage.gp2	0
+Tax	EBS:VolumeUsage.gp3	0
+Tax	EU-AWSSecretsManager-APIRequests	0
+Tax	EU-ConfigurationItemRecorded	0
+Tax	EU-DataTransfer-Out-Bytes	0
+Tax	EU-DataTransfer-Out-OBytes	0
+Tax	EU-PaidEventsRecorded	0
+Tax	EU-Requests-Tier1	0
+Tax	EU-Requests-Tier2	0
+Tax	EU-USW2-AWS-Out-Bytes	0
+Tax	EU-Vectors-Request-Tier1	0
+Tax	EUC1-AWSSecretsManagerAPIRequest	0
+Tax	EUC1-PaidEventsRecorded	0
+Tax	EUC1-Requests-Tier1	0
+Tax	EUC1-USW2-AWS-Out-Bytes	0
+Tax	EUN1-AWSSecretsManagerAPIRequest	0
+Tax	EUN1-PaidEventsRecorded	0
+Tax	EUN1-Requests-Tier1	0
+Tax	EUN1-USW2-AWS-Out-Bytes	0
+Tax	EUW2-AWSSecretsManagerAPIRequest	0
+Tax	EUW2-PaidEventsRecorded	0
+Tax	EUW2-Requests-Tier1	0
+Tax	EUW2-USW2-AWS-Out-Bytes	0
+Tax	EUW3-AWSSecretsManagerAPIRequest	0
+Tax	EUW3-PaidEventsRecorded	0
+Tax	EUW3-Requests-Tier1	0
+Tax	EUW3-USW2-AWS-Out-Bytes	0
+Tax	Global-AMR-AntiDDoS	0
+Tax	Global-AMR-AntiDDoS-Request	0
+Tax	Global-RequestV2-Tier1	0
+Tax	Global-RuleV2	0
+Tax	Global-SoftwareUsage-Contracts	0
+Tax	Global-WebACLV2	0
+Tax	HostUsage:mac2	0
+Tax	HostedZone	0
+Tax	InstanceUsage:db.r6i.xl	0
+Tax	InstanceUsage:db.t4g.large	0
+Tax	LCUUsage	0
+Tax	LoadBalancerUsage	0
+Tax	Multi-AZUsage:db.r6g.large	0
+Tax	NatGateway-Bytes	0
+Tax	NatGateway-Hours	0
+Tax	NodeUsage:cache.r7g.large	0
+Tax	NodeUsage:cache.t3.medium	0
+Tax	NodeUsage:cache.t3.micro	0
+Tax	NodeUsage:cache.t4g.medium	0
+Tax	OnDemand-StreamHour	0
+Tax	QS-User-Enterprise-Annual	0
+Tax	QS-User-Enterprise-Month	0
+Tax	RDS:ChargedBackupUsage	0
+Tax	RDS:GP2-Storage	0
+Tax	RDS:Multi-AZ-GP3-Storage	0
+Tax	ReadRequestUnits	0
+Tax	Recipients-EC2	0
+Tax	Recipients-Validation	0
+Tax	RegionalNatGateway-Hours	0
+Tax	Requests-Annotation-Tier1	0
+Tax	Requests-RBP	0
+Tax	Requests-Tier1	0
+Tax	Requests-Tier2	0
+Tax	Requests-Tier3	0
+Tax	SA-DataTransfer-Out-OBytes	0
+Tax	SAE1-AWSSecretsManagerAPIRequest	0
+Tax	SAE1-ConfigurationItemRecorded	0
+Tax	SAE1-DataEventsRecorded	0
+Tax	SAE1-EventsAnalyzed-AggregatedEvents	0
+Tax	SAE1-PaidEventsRecorded	0
+Tax	SAE1-Requests-Tier1	0
+Tax	SAE1-Requests-Tier2	0
+Tax	SAE1-TimedStorage-ByteHrs	0
+Tax	SAE1-USE1-AWS-Out-Bytes	0
+Tax	SAE1-USW2-AWS-Out-Bytes	0
+Tax	SoftwareUsage:c6in.xlarge	0
+Tax	SpotUsage:c4.2xlarge	0
+Tax	SpotUsage:c4.xlarge	0
+Tax	SpotUsage:c5.2xlarge	0
+Tax	SpotUsage:c5.xlarge	0
+Tax	SpotUsage:c5a.2xlarge	0
+Tax	SpotUsage:c5a.xlarge	0
+Tax	SpotUsage:c5d.xlarge	0
+Tax	SpotUsage:c5n.xlarge	0
+Tax	SpotUsage:c6a.2xlarge	0
+Tax	SpotUsage:c6a.large	0
+Tax	SpotUsage:c6a.xlarge	0
+Tax	SpotUsage:c6i.2xlarge	0
+Tax	SpotUsage:c6i.xlarge	0
+Tax	SpotUsage:c7a.large	0
+Tax	SpotUsage:c7a.xlarge	0
+Tax	SpotUsage:c7i-flex.2xlarge	0
+Tax	SpotUsage:c7i-flex.large	0
+Tax	SpotUsage:c7i-flex.xlarge	0
+Tax	SpotUsage:c7i.large	0
+Tax	SpotUsage:c7i.xlarge	0
+Tax	SpotUsage:c8i-flex.2xlarge	0
+Tax	SpotUsage:c8i-flex.large	0
+Tax	SpotUsage:c8i-flex.xlarge	0
+Tax	SpotUsage:c8i.large	0
+Tax	SpotUsage:c8i.xlarge	0
+Tax	SpotUsage:c8ib.large	0
+Tax	SpotUsage:c8id.xlarge	0
+Tax	SpotUsage:c8in.large	0
+Tax	SpotUsage:c8ine.2xlarge	0
+Tax	SpotUsage:c8ine.xlarge	0
+Tax	SpotUsage:m4.4xlarge	0
+Tax	SpotUsage:m5.2xlarge	0
+Tax	SpotUsage:m5.xlarge	0
+Tax	SpotUsage:m6a.2xlarge	0
+Tax	SpotUsage:m6a.large	0
+Tax	SpotUsage:m6a.xlarge	0
+Tax	SpotUsage:m6i.2xlarge	0
+Tax	SpotUsage:m6i.xlarge	0
+Tax	SpotUsage:m7a.xlarge	0
+Tax	SpotUsage:m7i-flex.2xlarge	0
+Tax	SpotUsage:m7i-flex.large	0
+Tax	SpotUsage:m7i-flex.xlarge	0
+Tax	SpotUsage:m7i.xlarge	0
+Tax	SpotUsage:m8a.xlarge	0
+Tax	SpotUsage:m8i-flex.xlarge	0
+Tax	SpotUsage:m8i.xlarge	0
+Tax	SpotUsage:m8ib.large	0
+Tax	SpotUsage:m8id.xlarge	0
+Tax	SpotUsage:m8ine.large	0
+Tax	SpotUsage:r4.xlarge	0
+Tax	SpotUsage:r5.2xlarge	0
+Tax	SpotUsage:r6a.2xlarge	0
+Tax	SpotUsage:r7a.xlarge	0
+Tax	SpotUsage:r7i.xlarge	0
+Tax	TagStorage-TagHrs	0
+Tax	TimedStorage-ByteHrs	0
+Tax	TimedStorage-GDA-ByteHrs	0
+Tax	TimedStorage-GIR-ByteHrs	0
+Tax	TimedStorage-SIA-ByteHrs	0
+Tax	US-DataTransfer-Out-OBytes	0
+Tax	USE1-APIRequest	0
+Tax	USE1-APN1-AWS-Out-Bytes	0
+Tax	USE1-APN2-AWS-Out-Bytes	0
+Tax	USE1-APN3-AWS-Out-Bytes	0
+Tax	USE1-APS1-AWS-Out-Bytes	0
+Tax	USE1-APS2-AWS-Out-Bytes	0
+Tax	USE1-APS3-AWS-Out-Bytes	0
+Tax	USE1-AWSSecretsManager-Secrets	0
+Tax	USE1-AWSSecretsManagerAPIRequest	0
+Tax	USE1-AccessFinding-Monitored-IAM-Resources	0
+Tax	USE1-AmazonEKS-Hours:perCluster	0
+Tax	USE1-Analysis-Runs	0
+Tax	USE1-ApiGatewayHttpRequest	0
+Tax	USE1-ApiGatewayRequest	0
+Tax	USE1-Application-Signals	0
+Tax	USE1-Build-Min:ARM:g1.medium	0
+Tax	USE1-CAN1-AWS-Out-Bytes	0
+Tax	USE1-CW:ObservationUsage	0
+Tax	USE1-Crawler-DPU-Hour	0
+Tax	USE1-DNS-Queries	0
+Tax	USE1-DataEventsRecorded	0
+Tax	USE1-DataProcessing-Bytes	0
+Tax	USE1-DataScanned-Bytes	0
+Tax	USE1-EU-AWS-Out-Bytes	0
+Tax	USE1-EUC1-AWS-Out-Bytes	0
+Tax	USE1-EUN1-AWS-Out-Bytes	0
+Tax	USE1-EUW2-AWS-Out-Bytes	0
+Tax	USE1-EUW3-AWS-Out-Bytes	0
+Tax	USE1-EqDC2-FlatRatePortUsage:10G-Tier1	0
+Tax	USE1-Event-64K-Chunks	0
+Tax	USE1-EventsAnalyzed-AggregatedEvents	0
+Tax	USE1-KiroEnterprise-Pro	0
+Tax	USE1-KiroEnterprise-ProMax	0
+Tax	USE1-KiroEnterprise-ProPlus	0
+Tax	USE1-Lambda-Code-Scanning	0
+Tax	USE1-Lambda-Standard-Scanning	0
+Tax	USE1-MP:USE1_InputTokenCount-Units	0
+Tax	USE1-MP:USE1_OutputTokenCount-Units	0
+Tax	USE1-NovaPro-input-tokens	0
+Tax	USE1-NovaPro-output-tokens	0
+Tax	USE1-PaidEventsRecorded	0
+Tax	USE1-ProtocolHours	0
+Tax	USE1-PublicIPv4:IdleAddress	0
+Tax	USE1-PublicIPv4:InUseAddress	0
+Tax	USE1-QuickSuite-Index	0
+Tax	USE1-RegionalNatGateway-Bytes	0
+Tax	USE1-ResolverNetworkInterface	0
+Tax	USE1-Runtime:Consumption-based:Memory	0
+Tax	USE1-Runtime:Consumption-based:vCPU	0
+Tax	USE1-SAE1-AWS-Out-Bytes	0
+Tax	USE1-Tenant-Count	0
+Tax	USE1-TimedStorage-ByteHrs	0
+Tax	USE1-TitanEmbeddingV2-Text-input-tokens	0
+Tax	USE1-TransitGateway-Bytes	0
+Tax	USE1-TransitGateway-Hours	0
+Tax	USE1-USE2-AWS-Out-Bytes	0
+Tax	USE1-USW1-AWS-Out-Bytes	0
+Tax	USE1-USW2-AWS-Out-Bytes	0
+Tax	USE1-VPCLattice-DataProcessing-Bytes	0
+Tax	USE1-VPCLattice-Service-Hourly	0
+Tax	USE1-VPN-large-Usage-Hours:ipsec.1	0
+Tax	USE1-VendedLog-Bytes	0
+Tax	USE1-VendedLog-Bytes-CFLogs	0
+Tax	USE1-VendedLog-Bytes-WAFLogs	0
+Tax	USE1-VpcEndpoint-Bytes	0
+Tax	USE1-VpcEndpoint-GWLBE-Bytes	0
+Tax	USE1-VpcEndpoint-GWLBE-Hours	0
+Tax	USE1-VpcEndpoint-Hours	0
+Tax	USE1-VpcResource-ODB-Consumer-Bytes	0
+Tax	USE1-WarmStorage-ByteHrs-EFS	0
+Tax	USE1-XRay-TracesStored	0
+Tax	USE1-container-image-initial-scan	0
+Tax	USE1-container-image-re-scan	0
+Tax	USE2-AWSSecretsManagerAPIRequest	0
+Tax	USE2-ConfigurationItemRecorded	0
+Tax	USE2-DataTransfer-Out-Bytes	0
+Tax	USE2-Event-64K-Chunks	0
+Tax	USE2-PaidEventsRecorded	0
+Tax	USE2-Requests-Tier1	0
+Tax	USE2-Requests-Tier2	0
+Tax	USE2-USW2-AWS-Out-Bytes	0
+Tax	USE2-Vectors-Request-Tier1	0
+Tax	USW1-AWSSecretsManagerAPIRequest	0
+Tax	USW1-ConfigurationItemRecorded	0
+Tax	USW1-DataTransfer-Out-Bytes	0
+Tax	USW1-EBS:SnapshotUsage	0
+Tax	USW1-EBS:VolumeUsage.gp3	0
+Tax	USW1-PaidEventsRecorded	0
+Tax	USW1-Requests-Tier1	0
+Tax	USW1-Requests-Tier2	0
+Tax	USW1-USW2-AWS-Out-Bytes	0
+Tax	USW1-Vectors-Request-Tier1	0
+Tax	USW2-AWSSecretsManagerAPIRequest	0
+Tax	USW2-ConfigurationItemRecorded	0
+Tax	USW2-PaidEventsRecorded	0
+Tax	USW2-Requests-Tier1	0
+Tax	USW2-Requests-Tier2	0
+Tax	USW2-Vectors-Request-Tier1	0
+Tax	VPN-Usage-Hours:ipsec.1	0
+Tax	Vectors-Request-Tier1	0
+Tax	Vectors-TimedStorage-ByteHrs	0
+Tax	WriteRequestUnits	0
+Tax	ap-northeast-1-KMS-Requests	0
+Tax	ap-northeast-2-KMS-Requests	0
+Tax	ap-northeast-3-KMS-Requests	0
+Tax	ap-south-1-KMS-Requests	0
+Tax	ap-southeast-1-KMS-Requests	0
+Tax	ap-southeast-2-KMS-Requests	0
+Tax	ca-central-1-KMS-Requests	0
+Tax	eu-central-1-KMS-Requests	0
+Tax	eu-north-1-KMS-Requests	0
+Tax	eu-west-1-KMS-Requests	0
+Tax	eu-west-2-KMS-Requests	0
+Tax	eu-west-3-KMS-Requests	0
+Tax	sa-east-1-KMS-Requests	0
+Tax	us-east-1-KMS-Keys	0
+Tax	us-east-1-KMS-Requests	0
+Tax	us-east-1-KMS-Requests-Asymmetric	0
+Tax	us-east-2-KMS-Requests	0
+Tax	us-west-1-KMS-Requests	0
+Tax	us-west-2-KMS-Requests	0

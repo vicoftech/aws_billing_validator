@@ -1,0 +1,97 @@
+# SERVICE <TAB> RECORD_TYPE <TAB> UnblendedCost (USD). Ahorros/descuentos por servicio
+# period=2026-11 start=2026-11-01 end_exclusive=2026-12-01 profile=org generated=2026-12-15T18:22:19Z
+AWS Backup	Solution Provider Program Discount	-0.0000037218
+AWS Backup	Usage	0.0000465216
+AWS CloudFormation	Usage	0
+AWS CloudShell	Solution Provider Program Discount	-0.0000001971
+AWS CloudShell	Usage	0.0000024647
+AWS CloudTrail	Solution Provider Program Discount	-16.014014048
+AWS CloudTrail	Usage	200.1751756
+AWS Config	Solution Provider Program Discount	-70.30368
+AWS Config	Usage	878.796
+AWS Cost Explorer	Solution Provider Program Discount	-0.0376
+AWS Cost Explorer	Usage	0.47
+AWS Direct Connect	Solution Provider Program Discount	-361.2416
+AWS Direct Connect	Usage	4515.52
+AWS Glue	Solution Provider Program Discount	-2.6235423104
+AWS Glue	Usage	32.79427888
+AWS Identity and Access Management Access Analyzer	Solution Provider Program Discount	-14.08
+AWS Identity and Access Management Access Analyzer	Usage	176
+AWS Key Management Service	Solution Provider Program Discount	-2.0635725291
+AWS Key Management Service	Usage	25.7946590409
+AWS Lambda	Solution Provider Program Discount	-0.0000086276
+AWS Lambda	Usage	0.0001078445
+AWS Secrets Manager	Solution Provider Program Discount	-10.0189954373
+AWS Secrets Manager	Usage	125.2375674439
+AWS Security Hub	Usage	0
+AWS Step Functions	Usage	0
+AWS Support (Business)	Solution Provider Program Discount	-21.338597233
+AWS Support (Business)	Support	304.8371033287
+AWS Transfer Family	Solution Provider Program Discount	-69.12
+AWS Transfer Family	Usage	864
+AWS WAF	Solution Provider Program Discount	-16.284428252
+AWS WAF	Usage	203.5553509752
+AWS X-Ray	Solution Provider Program Discount	-0.09857
+AWS X-Ray	Usage	1.232125
+Amazon API Gateway	Solution Provider Program Discount	-0.0024393858
+Amazon API Gateway	Usage	0.0304923262
+Amazon Bedrock	Solution Provider Program Discount	-0.0870019872
+Amazon Bedrock	Usage	1.08752484
+Amazon Bedrock AgentCore	Solution Provider Program Discount	-0.4862785182
+Amazon Bedrock AgentCore	Usage	6.0784814763
+Amazon CloudFront	Solution Provider Program Discount	-0.0136111764
+Amazon CloudFront	Usage	0.1701397294
+Amazon Cognito	Usage	0
+Amazon DynamoDB	Solution Provider Program Discount	-0.00609875
+Amazon DynamoDB	Usage	0.076234375
+Amazon EC2 Container Registry (ECR)	Solution Provider Program Discount	-1.2198217727
+Amazon EC2 Container Registry (ECR)	Usage	15.2477711496
+Amazon ElastiCache	Solution Provider Program Discount	-41.5296
+Amazon ElastiCache	Usage	519.12
+EC2 - Other	Solution Provider Program Discount	-118.5707134601
+EC2 - Other	Usage	1482.1339099119
+Amazon Elastic Compute Cloud - Compute	Solution Provider Program Discount	-797.0646803146
+Amazon Elastic Compute Cloud - Compute	Usage	9963.308504252
+Amazon Elastic Container Service for Kubernetes	Solution Provider Program Discount	-42.88954736
+Amazon Elastic Container Service for Kubernetes	Usage	536.119342
+Amazon Elastic File System	Solution Provider Program Discount	-0.000035136
+Amazon Elastic File System	Usage	0.000439488
+Amazon Elastic Load Balancing	Solution Provider Program Discount	-22.0096088759
+Amazon Elastic Load Balancing	Usage	275.1201109858
+Amazon Inspector	Solution Provider Program Discount	-2.3805211367
+Amazon Inspector	Usage	29.7565142082
+Amazon Kinesis	Solution Provider Program Discount	-2.304
+Amazon Kinesis	Usage	28.8
+Amazon QuickSight	Solution Provider Program Discount	-6.819999417
+Amazon QuickSight	Usage	85.249991952
+Amazon Relational Database Service	Solution Provider Program Discount	-164.5669044926
+Amazon Relational Database Service	Usage	2057.0863067238
+Amazon Route 53	Solution Provider Program Discount	-253.296741489
+Amazon Route 53	Usage	3166.2092686125
+Amazon Simple Email Service	Solution Provider Program Discount	-1.2146654113
+Amazon Simple Email Service	Usage	15.1833172056
+Amazon Simple Notification Service	Solution Provider Program Discount	-0.0627816451
+Amazon Simple Notification Service	Usage	0.7847713522
+Amazon Simple Queue Service	Solution Provider Program Discount	-0.3037926085
+Amazon Simple Queue Service	Usage	3.7974077341
+Amazon Simple Storage Service	Solution Provider Program Discount	-32.3608010051
+Amazon Simple Storage Service	Usage	762.0422981807
+Amazon Virtual Private Cloud	Solution Provider Program Discount	-238.0275579396
+Amazon Virtual Private Cloud	Usage	2975.3444744475
+AmazonCloudWatch	Bundled Discount	-0.0642160786
+AmazonCloudWatch	Solution Provider Program Discount	-408.7298750388
+AmazonCloudWatch	Usage	5109.1876536738
+Claude Haiku 4.5 (Amazon Bedrock Edition)	Usage	7.8893936
+Claude Sonnet 4.6 (Amazon Bedrock Edition)	Usage	60.2644152
+CloudWatch Events	Solution Provider Program Discount	-0.00004784
+CloudWatch Events	Usage	0.000598
+CodeBuild	Solution Provider Program Discount	-0.01288
+CodeBuild	Usage	0.161
+Fortinet FortiGate VM Next-Generation Firewall | Network Security	Usage	1468.8
+Kiro	Credit	-0.32
+Kiro	FlatRateSubscription	1832.3147372
+Kiro	Solution Provider Program Discount	-146.585178976
+Kiro	Usage	0
+Oracle Database@AWS	Other	19166.66
+Oracle Database@AWS	Usage	0
+Tax	Tax	0

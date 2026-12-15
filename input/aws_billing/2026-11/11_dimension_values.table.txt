@@ -1,0 +1,96 @@
+# Valores de dimension del periodo: DIMENSION <TAB> VALOR (verificar nombres exactos de RECORD_TYPE/SERVICE)
+# period=2026-11 start=2026-11-01 end_exclusive=2026-12-01 profile=org generated=2026-12-15T18:22:19Z
+
+RECORD_TYPE        Bundled Discount
+RECORD_TYPE        Credit
+RECORD_TYPE        FlatRateSubscription
+RECORD_TYPE        Other
+RECORD_TYPE        Solution Provider Program Discount
+RECORD_TYPE        Support
+RECORD_TYPE        Tax
+RECORD_TYPE        Usage
+BILLING_ENTITY     AWS
+BILLING_ENTITY     AWS Marketplace
+SERVICE            AWS Backup
+SERVICE            AWS CloudFormation
+SERVICE            AWS CloudShell
+SERVICE            AWS CloudTrail
+SERVICE            AWS Config
+SERVICE            AWS Cost Explorer
+SERVICE            AWS Direct Connect
+SERVICE            AWS Glue
+SERVICE            AWS Identity and Access Management Access Analyzer
+SERVICE            AWS Key Management Service
+SERVICE            AWS Lambda
+SERVICE            AWS Secrets Manager
+SERVICE            AWS Security Hub
+SERVICE            AWS Step Functions
+SERVICE            AWS Support (Business)
+SERVICE            AWS Transfer Family
+SERVICE            AWS WAF
+SERVICE            AWS X-Ray
+SERVICE            Amazon API Gateway
+SERVICE            Amazon Bedrock
+SERVICE            Amazon Bedrock AgentCore
+SERVICE            Amazon CloudFront
+SERVICE            Amazon Cognito
+SERVICE            Amazon DynamoDB
+SERVICE            Amazon EC2 Container Registry (ECR)
+SERVICE            Amazon ElastiCache
+SERVICE            EC2 - Other
+SERVICE            Amazon Elastic Compute Cloud - Compute
+SERVICE            Amazon Elastic Container Service for Kubernetes
+SERVICE            Amazon Elastic File System
+SERVICE            Amazon Elastic Load Balancing
+SERVICE            Amazon Inspector
+SERVICE            Amazon Kinesis
+SERVICE            Amazon QuickSight
+SERVICE            Amazon Relational Database Service
+SERVICE            Amazon Route 53
+SERVICE            Amazon Simple Email Service
+SERVICE            Amazon Simple Notification Service
+SERVICE            Amazon Simple Queue Service
+SERVICE            Amazon Simple Storage Service
+SERVICE            Amazon Virtual Private Cloud
+SERVICE            AmazonCloudWatch
+SERVICE            Claude Haiku 4.5 (Amazon Bedrock Edition)
+SERVICE            Claude Sonnet 4.6 (Amazon Bedrock Edition)
+SERVICE            CloudWatch Events
+SERVICE            CodeBuild
+SERVICE            Fortinet FortiGate VM Next-Generation Firewall | Network Security
+SERVICE            Kiro
+SERVICE            Oracle Database@AWS
+SERVICE            Tax
+LEGAL_ENTITY_NAME  Amazon Web Services, Inc.
+LEGAL_ENTITY_NAME  Anthropic, PBC
+LEGAL_ENTITY_NAME  Fortinet, Inc.
+LEGAL_ENTITY_NAME  Oracle America, Inc
+INVOICING_ENTITY   Amazon Web Services, Inc.
+LINKED_ACCOUNT     023439858938
+LINKED_ACCOUNT     050002895125
+LINKED_ACCOUNT     121490076910
+LINKED_ACCOUNT     158363271943
+LINKED_ACCOUNT     172425752316
+LINKED_ACCOUNT     293693562766
+LINKED_ACCOUNT     315453809993
+LINKED_ACCOUNT     395982337207
+LINKED_ACCOUNT     396854162393
+LINKED_ACCOUNT     404870839523
+LINKED_ACCOUNT     438585988381
+LINKED_ACCOUNT     492162559984
+LINKED_ACCOUNT     497546276009
+LINKED_ACCOUNT     573360954862
+LINKED_ACCOUNT     585369386607
+LINKED_ACCOUNT     640886752200
+LINKED_ACCOUNT     645416612664
+LINKED_ACCOUNT     660622823214
+LINKED_ACCOUNT     664841855570
+LINKED_ACCOUNT     680529961276
+LINKED_ACCOUNT     693080221775
+LINKED_ACCOUNT     707133230138
+LINKED_ACCOUNT     709867295814
+LINKED_ACCOUNT     781425929904
+LINKED_ACCOUNT     817323389945
+LINKED_ACCOUNT     835582727435
+LINKED_ACCOUNT     847834418927
+LINKED_ACCOUNT     948860674507

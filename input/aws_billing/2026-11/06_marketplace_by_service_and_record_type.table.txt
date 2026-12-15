@@ -1,0 +1,9 @@
+# SERVICE <TAB> RECORD_TYPE <TAB> UnblendedCost (USD) filtrado BILLING_ENTITY='AWS Marketplace'
+# period=2026-11 start=2026-11-01 end_exclusive=2026-12-01 profile=org generated=2026-12-15T18:22:19Z
+
+Claude Haiku 4.5 (Amazon Bedrock Edition)                          Usage  7.8893936
+Claude Sonnet 4.6 (Amazon Bedrock Edition)                         Usage  60.2644152
+Fortinet FortiGate VM Next-Generation Firewall | Network Security  Usage  1468.8
+Oracle Database@AWS                                                Other  19166.66
+Oracle Database@AWS                                                Usage  0
+Tax                                                                Tax    0

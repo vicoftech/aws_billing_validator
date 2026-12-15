@@ -1,0 +1,4 @@
+# BILLING_ENTITY <TAB> UnblendedCost (USD). AWS vs AWS Marketplace
+# period=2026-11 start=2026-11-01 end_exclusive=2026-12-01 profile=org generated=2026-12-15T18:22:19Z
+AWS	33328.6696947526
+AWS Marketplace	20703.6138088

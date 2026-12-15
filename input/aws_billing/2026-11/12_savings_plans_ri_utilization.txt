@@ -1,0 +1,33 @@
+# Utilizacion de Savings Plans / Reservas (mejor esfuerzo; error = no aplica)
+# period=2026-11 start=2026-11-01 end_exclusive=2026-12-01 profile=org generated=2026-12-15T18:22:19Z
+## get-savings-plans-utilization (Total)
+aws.exe : 
+En C:\Users\02416\Documents\git\billings_validator\scripts\collect_aw
+s_billing.ps1: 85 Carácter: 15
++     $stdout = & aws @AwsBase @AwsArgs 2>$errFile
++               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteExce 
+   ption
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+An error occurred (DataUnavailableException) when calling the 
+GetSavingsPlansUtilization operation: 
+
+## get-reservation-utilization (Total)
+AmortizedRecurringFee: '0'
+AmortizedUpfrontFee: '0'
+NetRISavings: '0'
+OnDemandCostOfRIHoursUsed: '0'
+PurchasedHours: '0'
+PurchasedUnits: '0'
+RICostForUnusedHours: '0'
+RealizedSavings: '0'
+TotalActualHours: '0'
+TotalActualUnits: '0'
+TotalAmortizedFee: '0'
+TotalPotentialRISavings: '0'
+UnrealizedSavings: '0'
+UnusedHours: '0'
+UnusedUnits: '0'
+UtilizationPercentage: '0'
+UtilizationPercentageInUnits: '0'

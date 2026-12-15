@@ -1,0 +1,5 @@
+period=2026-11
+profile=org
+generated=2026-12-15T18:22:19Z
+marketplace_entity=AWS Marketplace
+failed=none

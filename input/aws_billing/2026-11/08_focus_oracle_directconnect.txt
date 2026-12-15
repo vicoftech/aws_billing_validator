@@ -1,0 +1,6 @@
+# Extracto de 07: SERVICE <TAB> USAGE_TYPE <TAB> UnblendedCost (solo Oracle / Direct Connect)
+# period=2026-11 start=2026-11-01 end_exclusive=2026-12-01 profile=org generated=2026-12-15T18:22:19Z
+AWS Direct Connect	USE1-EqDC2-FlatRatePortUsage:10G-Tier1	4154.2784
+Oracle Database@AWS	Global-SoftwareUsage-Contracts	19166.66
+Oracle Database@AWS	MP:Usage-Units	0
+Oracle Database@AWS	USE2-MP:Usage-Units	0

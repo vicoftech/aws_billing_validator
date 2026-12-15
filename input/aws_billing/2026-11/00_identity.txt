@@ -1,0 +1,26 @@
+# Identidad y organizacion (el validador lee account_id)
+# period=2026-11 start=2026-11-01 end_exclusive=2026-12-01 profile=org generated=2026-12-15T18:22:19Z
+account_id	121490076910
+# --- organizations describe-organization (id, payer) ---
+# aws.exe : 
+# En C:\Users\02416\Documents\git\billings_validator\scripts\collect_aws_billing.
+# ps1: 85 Carácter: 15
+# +     $stdout = & aws @AwsBase @AwsArgs 2>$errFile
+# +               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#     + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+#     + FullyQualifiedErrorId : NativeCommandError
+#  
+# An error occurred (AccessDeniedException) when calling the 
+# DescribeOrganization operation: You don't have permissions to access this 
+# resource.
+# --- organizations list-accounts (AccountId, Name, Status) ---
+# aws.exe : 
+# En C:\Users\02416\Documents\git\billings_validator\scripts\collect_aws_billing.
+# ps1: 85 Carácter: 15
+# +     $stdout = & aws @AwsBase @AwsArgs 2>$errFile
+# +               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#     + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+#     + FullyQualifiedErrorId : NativeCommandError
+#  
+# An error occurred (AccessDeniedException) when calling the ListAccounts 
+# operation: You don't have permissions to access this resource.
