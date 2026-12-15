@@ -6,6 +6,7 @@ from pathlib import Path
 import typer
 
 from src.aws_billing_client import AwsBillingError, aws_billing_to_dict, fetch_aws_billing
+from src.aws_billing_input import load_aws_billing_from_input
 from src.comparator import compare_invoice_to_aws
 from src.config_loader import load_config
 from src.pdf_parser import PdfParseError, invoice_data_to_dict, parse_invoice_pdf
@@ -44,6 +45,14 @@ def run(
     output: Path = typer.Option(Path("reports"), "--output", "-o", help="Directorio de reportes."),
     raw_dir: Path = typer.Option(Path("data/raw"), "--raw-dir", help="Directorio para JSON intermedios."),
     skip_aws: bool = typer.Option(False, "--skip-aws", help="Omitir consulta AWS (solo parse PDF)."),
+    aws_input: Path | None = typer.Option(
+        None,
+        "--aws-input",
+        help=(
+            "Carpeta con el billing AWS exportado por scripts/collect_aws_billing.* "
+            "(p. ej. input/aws_billing). Modo OFFLINE: no consulta AWS."
+        ),
+    ),
 ) -> None:
     """Ejecuta el flujo completo: parse PDF, AWS billing, comparar y reporte."""
     if not config_path.exists():
@@ -77,9 +86,13 @@ def run(
         typer.secho("Modo --skip-aws: no se consultará AWS ni se generará reporte completo.", fg=typer.colors.YELLOW)
         raise typer.Exit(code=0)
 
-    typer.echo(f"[AWS] Consultando Cost Explorer (perfil: {config.aws_profile})...")
     try:
-        aws_data = fetch_aws_billing(period, config, profile=profile)
+        if aws_input is not None:
+            typer.echo(f"[AWS] Cargando billing exportado (offline): {aws_input}")
+            aws_data = load_aws_billing_from_input(aws_input, period, config)
+        else:
+            typer.echo(f"[AWS] Consultando Cost Explorer (perfil: {config.aws_profile})...")
+            aws_data = fetch_aws_billing(period, config, profile=profile)
     except AwsBillingError as exc:
         typer.secho(str(exc), fg=typer.colors.RED, err=True)
         raise typer.Exit(code=1) from exc
@@ -96,6 +109,8 @@ def run(
         for name, amount in sorted(aws_data.savings_breakdown.items()):
             typer.echo(f"      - {name}: USD {amount:,.2f}")
     typer.echo(f"   Total AWS ajustado:  USD {aws_data.total:,.2f}")
+    for note in aws_data.notes:
+        typer.secho(f"   Aviso: {note}", fg=typer.colors.YELLOW)
     typer.echo(f"   JSON AWS: {aws_json_path}")
 
     typer.echo("[CMP] Comparando factura vs. AWS...")

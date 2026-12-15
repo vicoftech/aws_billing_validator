@@ -223,6 +223,20 @@ def compare_invoice_to_aws(
             )
         )
 
+    # Servicios destacados (Oracle@AWS, Direct Connect): se informa su importe y si
+    # provienen de Marketplace o de AWS directo. Ya están incluidos en el total AWS.
+    highlighted = [
+        (service, amount, service in marketplace_canonical)
+        for service, amount in sorted(aws_by_service.items())
+        if any(k.lower() in service.lower() for k in config.marketplace_highlight_keywords)
+    ]
+    if highlighted:
+        detail = "; ".join(
+            f"{name}: {amount:.2f} USD ({'AWS Marketplace' if is_mp else 'AWS directo'})"
+            for name, amount, is_mp in highlighted
+        )
+        findings.append(f"Servicios destacados incluidos en el costo AWS: {detail}.")
+
     if consolidated:
         consolidated_line = next(
             line for line in invoice.lines if not line.is_provider_fee

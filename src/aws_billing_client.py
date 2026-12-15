@@ -21,6 +21,10 @@ DEFAULT_SAVINGS_RECORD_TYPES = [
 ]
 
 
+def _norm_record_type(value: str) -> str:
+    return "".join(c for c in value.lower() if c.isalnum())
+
+
 def _month_bounds(billing_month: str) -> tuple[date, date]:
     year_str, month_str = billing_month.split("-")
     year = int(year_str)
@@ -59,7 +63,10 @@ def _fetch_savings_breakdown(
     time_period: dict,
     savings_record_types: list[str],
 ) -> tuple[Decimal, dict[str, Decimal]]:
-    record_types = savings_record_types or DEFAULT_SAVINGS_RECORD_TYPES
+    # Comparación tolerante: "Solution Provider Program Discount" == "SolutionProviderProgramDiscount".
+    record_types = {
+        _norm_record_type(r) for r in (savings_record_types or DEFAULT_SAVINGS_RECORD_TYPES)
+    }
     groups = _paginate_cost_and_usage(
         client,
         {
@@ -73,7 +80,7 @@ def _fetch_savings_breakdown(
     breakdown: dict[str, Decimal] = {}
     for group in groups:
         record_type = group["Keys"][0]
-        if record_type not in record_types:
+        if _norm_record_type(record_type) not in record_types:
             continue
         amount = _parse_cost_amount(group["Metrics"]["UnblendedCost"]["Amount"])
         if amount == 0:

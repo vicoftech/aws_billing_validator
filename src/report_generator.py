@@ -136,6 +136,8 @@ def generate_report(
 - ⭐ = contratación destacada (p. ej. Oracle Database@AWS).
 """
 
+    aws_notes = "".join(f"- {n}\n" for n in aws_data.notes)
+
     content = f"""# Validación de Factura AWS — {period} — Factura N° {invoice_label}
 
 ## Resumen
@@ -163,7 +165,7 @@ def generate_report(
 ## Notas metodológicas
 - Fuente de datos AWS: Cost Explorer (GetCostAndUsage), consultado el {aws_data.fetched_at.strftime("%Y-%m-%d %H:%M UTC")}.
 - Total AWS ajustado = UnblendedCost por servicio (incluye AWS Marketplace, entidad `{config.marketplace_billing_entity}`) + ahorros/descuentos del proveedor (tab Savings: {", ".join(aws_data.savings_breakdown.keys()) or "N/A"}).
-- Tolerancias aplicadas: línea ±{config.per_line_pct}% o ±USD {config.per_line_abs_usd}; total ±{config.total_pct}%.
+{aws_notes}- Tolerancias aplicadas: línea ±{config.per_line_pct}% o ±USD {config.per_line_abs_usd}; total ±{config.total_pct}%.
 - Tipo de cambio usado: {config.fx_source} ({config.fixed_rate} {config.invoice_currency} → USD).
 - Moneda factura: {invoice.currency}.
 

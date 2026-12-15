@@ -58,6 +58,8 @@ class AwsBillingData(BaseModel):
     total: Decimal
     account_id: str | None = None
     fetched_at: datetime = Field(default_factory=datetime.now)
+    # Avisos de la carga (p. ej. record types no tratados como ahorro).
+    notes: list[str] = Field(default_factory=list)
 
 
 class ComparisonLine(BaseModel):

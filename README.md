@@ -32,6 +32,15 @@ python -m src.cli run \
   --output reports/
 ```
 
+Modo offline (sin acceso al profile AWS): recolectar el billing con `scripts/collect_aws_billing.sh|.ps1`
+en una PC con acceso, commitear `input/aws_billing/<YYYY-MM>/` y correr:
+
+```bash
+python -m src.cli run --invoice data/invoices/factura.pdf --aws-input input/aws_billing
+```
+
+Ver [`input/README.md`](input/README.md) (ahorros del proveedor se suman al costo; Marketplace —Oracle@AWS— y Direct Connect se desglosan).
+
 Solo parsear PDF (sin AWS):
 
 ```bash

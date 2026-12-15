@@ -1,0 +1,6 @@
+# RECORD_TYPE <TAB> UnblendedCost
+Usage	2065.00
+SolutionProviderProgramDiscount	-90.00
+Bundled Discount	-10.00
+Tax	10.00
+Credit	-5.00

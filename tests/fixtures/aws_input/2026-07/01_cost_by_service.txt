@@ -1,0 +1,6 @@
+# SERVICE <TAB> UnblendedCost
+Amazon Elastic Compute Cloud - Compute	1000.00
+Amazon Simple Storage Service	200.00
+Oracle Database@AWS	810.00
+AWS Direct Connect	55.00
+Tax	10.00

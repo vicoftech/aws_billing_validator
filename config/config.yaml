@@ -6,15 +6,21 @@ aws:
   # porque el proveedor los factura dentro del consolidado; aquí solo se desglosan.
   marketplace_billing_entity: AWS Marketplace
   # Servicios Marketplace a resaltar en el reporte (match por substring, case-insensitive).
+  # También se usa para destacar servicios AWS directos (p. ej. Direct Connect).
   marketplace_highlight_keywords:
     - oracle
+    - direct connect
   # Ahorros retenidos por el proveedor (tab "Savings" / descuentos SPP) que se
   # suman al UnblendedCost para comparar contra lo facturado al consumidor.
+  # La comparación ignora espacios/mayúsculas: "Bundled Discount" == "BundledDiscount".
+  # Verificar contra input/aws_billing/<periodo>/11_dimension_values.txt (RECORD_TYPE).
   savings_record_types:
     - Solution Provider Program Discount
     - Bundled Discount
     - Private Rate Discount
     - Distributor Discount
+    - Enterprise Discount Program Discount
+    - EDP Discount
   consolidated_invoice_keywords:
     - aws resale
     - servicios aws
