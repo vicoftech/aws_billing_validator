@@ -7,7 +7,7 @@ venv/
 .env
 
 # Datos sensibles (facturas y costos reales)
-data/invoices/
+
 data/raw/
 reports/
 
