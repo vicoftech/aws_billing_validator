@@ -76,7 +76,7 @@ CURRENCY_PATTERN = re.compile(
     re.IGNORECASE,
 )
 TOTAL_PATTERN = re.compile(
-    r"(?:total|grand\s+total|amount\s+due|importe\s+total)\s*:?\s*"
+    r"(?:total|grand\s+total|amount\s+due|importe\s+total)\s*(?P<sep>:)?\s*"
     r"(?P<currency>USD|EUR|DOP|\$)?\s*"
     rf"(?P<amount>{ARG_AMOUNT}|{USD_AMOUNT})",
     re.IGNORECASE,
@@ -445,7 +445,11 @@ def parse_invoice_pdf(pdf_path: Path, config: AppConfig) -> InvoiceData:
         tax = _parse_amount(tax_match.group("amount"))
 
     total = None
-    total_match = TOTAL_PATTERN.search(full_text)
+    # Preferir "TOTAL : monto" (con dos puntos) sobre el encabezado de columna "... TOTAL"
+    # seguido de un monto en la línea siguiente (p. ej. el IVA en facturas Cloudhesive).
+    total_matches = list(TOTAL_PATTERN.finditer(full_text))
+    with_sep = [m for m in total_matches if m.group("sep")]
+    total_match = with_sep[-1] if with_sep else (total_matches[0] if total_matches else None)
     if total_match:
         total = _parse_amount(total_match.group("amount"))
     if total is None:

@@ -32,6 +32,11 @@ def _save_json(path: Path, payload: dict) -> None:
         json.dump(payload, f, indent=2, ensure_ascii=False, default=str)
 
 
+@app.callback()
+def _root() -> None:
+    """Valida facturas PDF de AWS contra billing real (Cost Explorer)."""
+
+
 @app.command("run")
 def run(
     invoice: Path = typer.Option(..., "--invoice", "-i", help="Ruta al PDF de la factura."),
