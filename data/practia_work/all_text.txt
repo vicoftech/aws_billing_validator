@@ -1,0 +1,981 @@
+#### FILE 1409063777219389756.PDF pages=1
+A
+FACTURA
+COD.01
+N° 0004- 00004151
+Fecha: 16/09/2026
+ORIGINAL
+C.U.I.T.: 30-70946836-3
+ING.BRUTOS.: 30-70946836-3
+Pragma Tecnología y Desarrollo S.R.L. INICIO DE ACTIVIDADES: 01/12/2005
+San Martín 550 - 1º Piso - CABA
+NUEVO BANCO ENTRE RIOS S.A.
+Monte Caseros 128
+(3100) - Paraná, Provincia de Entre Ríos
+ENTRE RIOS
+ARGENTINA
+IVA: RESPONSABLE INSCRIPTO CUIT: 33-70799551-9
+Condición de Venta:30 DIAS Vencimiento: 16/10/2026
+Descripcion Total
+Por servicios profesionales Banco de Entre Ríos - servicio Agosto 2026 - Proyecto Biocatch 4.099.918,64
+Moneda: PS PESOS
+Subtotal: IVA: Total:
+21.00%
+4.099.918,64 860.982,91 0,00 0,00 4.960.901,55
+Son PESOS: Cuatro millones novecientos sesenta mil novecientos uno con cincuenta y cinco Centavos
+EXCEDIDO EL PLAZO DE LA CONDICIÓN DE VENTA, ESTA FACTURA DEVENGARA UN INTERÉS IGUAL AL ESTABLECIDO EN PLAZA
+PARA LAS TASAS ACTIVAS.
+CAE: 86373331841575
+Vto.: 26/09/2026
+CCO9200-CCO9200AJ6D.QRP - v1.0
+#### FILE 1409063777219400019.PDF pages=1
+A
+FACTURA FCE A
+COD.201
+N° 0004- 00006759
+Fecha: 16/09/2026
+ORIGINAL
+C.U.I.T.: 30-70946836-3
+ING.BRUTOS.: 30-70946836-3
+Pragma Tecnología y Desarrollo S.R.L. INICIO DE ACTIVIDADES: 01/12/2005
+CBU: 0720087820000001371240
+San Martín 550 - 1º Piso - CABA
+BANCO SAN JUAN S.A. Fecha de Vto: 16/10/2026
+Av Ignacio de la Roza 85 Oeste Cmp Vinculado: 16/10/2026
+(5400) - San Juan, Provincia de San Juan
+SAN JUAN
+ARGENTINA
+IVA: RESPONSABLE INSCRIPTO CUIT: 30-50000944-2
+Condición de Venta:30 DIAS Vencimiento: 16/10/2026
+Descripcion Total
+Por servicios profesionales Banco de San Juan - servicio Agosto 26- Proyecto Empresas Plataforma / 13.919.517,07
+Estabilización / Negocio /Inversiones/Financiación
+Moneda: PS PESOS
+Subtotal: IVA: Total:
+21.00%
+13.919.517,07 2.923.098,58 0,00 0,00 16.842.615,65
+Son PESOS: Dieciseis millones ochocientos cuarenta y dos mil seiscientos quince con sesenta y cinco Centavos
+EXCEDIDO EL PLAZO DE LA CONDICIÓN DE VENTA, ESTA FACTURA DEVENGARA UN INTERÉS IGUAL AL ESTABLECIDO EN PLAZA
+PARA LAS TASAS ACTIVAS.
+CAE: 86373331859160
+Vto.: 16/09/2026
+Ley N° 27440 - Art. 5. Inc. i) En el texto de la “Factura de Crédito Electrónica MiPyMEs” deberá expresarse que ésta se considerará aceptada si, al vencimiento del plazo
+de treinta (30) días corridos desde su recepción en el domicilio fiscal electrónico del comprador o locatario, no se hubiera registrado su rechazo total o su aceptación;
+y que si, al vencimiento del citado plazo no se hubiera registrado la cancelación, se considerará que la misma constituye título ejecutivo, en los términos del artículo
+523 del Código Procesal Civil y Comercial de la Nación y concordantes. Asimismo, la “Factura de Crédito Electrónica MiPyMEs” deberá expresar que su aceptación, expresa o
+tácita, implicará la plena conformidad para la transferencia de la información contenida en el documento desde el “Registro de Facturas Electrónicas MiPyMEs” a terceros,
+en caso de que el vendedor o locador optase por su cesión, transmisión o negociación.
+CCO9200-CCO9200AJ6C.QRP - v1.0
+#### FILE 1409081369405199941.PDF pages=1
+A
+FACTURA FCE A
+COD.201
+N° 0004- 00006757
+Fecha: 16/09/2026
+ORIGINAL
+C.U.I.T.: 30-70946836-3
+ING.BRUTOS.: 30-70946836-3
+Pragma Tecnología y Desarrollo S.R.L. INICIO DE ACTIVIDADES: 01/12/2005
+CBU: 0720087820000001371240
+San Martín 550 - 1º Piso - CABA
+NUEVO BANCO SANTA FE S.A. Fecha de Vto: 16/10/2026
+Tucumán 2545 - 2P Cmp Vinculado: 16/10/2026
+(3000) - Santa Fe, Pcia de Santa Fe
+SANTA FE
+ARGENTINA
+IVA: RESPONSABLE INSCRIPTO CUIT: 30-69243266-1
+Condición de Venta:30 DIAS Vencimiento: 16/10/2026
+Descripcion Total
+Por servicois profesionales. Banco de Santa Fe -servicio Agosto 26- Proyecto Empresas Plataforma / 67.319.846,16
+Estabilización / Negocio /Inversiones/Financiación
+Moneda: PS PESOS
+Subtotal: IVA: Total:
+21.00%
+67.319.846,16 14.137.167,69 0,00 0,00 81.457.013,85
+Son PESOS: Ochenta y un millones cuatrocientos cincuenta y siete mil trece con ochenta y cinco Centavos
+EXCEDIDO EL PLAZO DE LA CONDICIÓN DE VENTA, ESTA FACTURA DEVENGARA UN INTERÉS IGUAL AL ESTABLECIDO EN PLAZA
+PARA LAS TASAS ACTIVAS.
+CAE: 86373331851426
+Vto.: 16/09/2026
+Ley N° 27440 - Art. 5. Inc. i) En el texto de la “Factura de Crédito Electrónica MiPyMEs” deberá expresarse que ésta se considerará aceptada si, al vencimiento del plazo
+de treinta (30) días corridos desde su recepción en el domicilio fiscal electrónico del comprador o locatario, no se hubiera registrado su rechazo total o su aceptación;
+y que si, al vencimiento del citado plazo no se hubiera registrado la cancelación, se considerará que la misma constituye título ejecutivo, en los términos del artículo
+523 del Código Procesal Civil y Comercial de la Nación y concordantes. Asimismo, la “Factura de Crédito Electrónica MiPyMEs” deberá expresar que su aceptación, expresa o
+tácita, implicará la plena conformidad para la transferencia de la información contenida en el documento desde el “Registro de Facturas Electrónicas MiPyMEs” a terceros,
+en caso de que el vendedor o locador optase por su cesión, transmisión o negociación.
+CCO9200-CCO9200AJ6C.QRP - v1.0
+#### FILE 1409098961591392799.PDF pages=1
+A
+FACTURA
+COD.01
+N° 0004- 00004156
+Fecha: 16/09/2026
+ORIGINAL
+C.U.I.T.: 30-70946836-3
+ING.BRUTOS.: 30-70946836-3
+Pragma Tecnología y Desarrollo S.R.L. INICIO DE ACTIVIDADES: 01/12/2005
+San Martín 550 - 1º Piso - CABA
+BANCO SANTA CRUZ S.A.
+Av. Roca 812
+(9400) - Río Gallegos, Provincia de Santa Cruz
+SANTA CRUZ
+ARGENTINA
+IVA: RESPONSABLE INSCRIPTO CUIT: 30-50009880-1
+Condición de Venta:30 DIAS Vencimiento: 16/10/2026
+Descripcion Total
+Por servicios profesionales Banco de Santa Cruz - servicio Agosto 2026 - Proyecto Pagos 1.468.435,20
+Moneda: PS PESOS
+Subtotal: IVA: Total:
+21.00%
+1.468.435,20 308.371,39 0,00 0,00 1.776.806,59
+Son PESOS: Un millon setecientos setenta y seis mil ochocientos seis con cincuenta y nueve Centavos
+EXCEDIDO EL PLAZO DE LA CONDICIÓN DE VENTA, ESTA FACTURA DEVENGARA UN INTERÉS IGUAL AL ESTABLECIDO EN PLAZA
+PARA LAS TASAS ACTIVAS.
+CAE: 86373331841871
+Vto.: 26/09/2026
+CCO9200-CCO9200AJ6D.QRP - v1.0
+#### FILE 1409116553777533266.PDF pages=1
+A
+FACTURA
+COD.01
+N° 0004- 00004152
+Fecha: 16/09/2026
+ORIGINAL
+C.U.I.T.: 30-70946836-3
+ING.BRUTOS.: 30-70946836-3
+Pragma Tecnología y Desarrollo S.R.L. INICIO DE ACTIVIDADES: 01/12/2005
+San Martín 550 - 1º Piso - CABA
+BANCO SAN JUAN S.A.
+Av Ignacio de la Roza 85 Oeste
+(5400) - San Juan, Provincia de San Juan
+SAN JUAN
+ARGENTINA
+IVA: RESPONSABLE INSCRIPTO CUIT: 30-50000944-2
+Condición de Venta:30 DIAS Vencimiento: 16/10/2026
+Descripcion Total
+Por servicios profesionales Banco de San Juan - servicio Agosto 2026 - Proyecto Biocatch 2.033.689,80
+Moneda: PS PESOS
+Subtotal: IVA: Total:
+21.00%
+2.033.689,80 427.074,86 0,00 0,00 2.460.764,66
+Son PESOS: Dos millones cuatrocientos sesenta mil setecientos sesenta y cuatro con sesenta y seis Centavos
+EXCEDIDO EL PLAZO DE LA CONDICIÓN DE VENTA, ESTA FACTURA DEVENGARA UN INTERÉS IGUAL AL ESTABLECIDO EN PLAZA
+PARA LAS TASAS ACTIVAS.
+CAE: 86373331841606
+Vto.: 26/09/2026
+CCO9200-CCO9200AJ6D.QRP - v1.0
+#### FILE 1409151738149377608.PDF pages=1
+A
+FACTURA FCE A
+COD.201
+N° 0004- 00006753
+Fecha: 16/09/2026
+ORIGINAL
+C.U.I.T.: 30-70946836-3
+ING.BRUTOS.: 30-70946836-3
+Pragma Tecnología y Desarrollo S.R.L. INICIO DE ACTIVIDADES: 01/12/2005
+CBU: 0720087820000001371240
+San Martín 550 - 1º Piso - CABA
+NUEVO BANCO SANTA FE S.A. Fecha de Vto: 16/10/2026
+Tucumán 2545 - 2P Cmp Vinculado: 16/10/2026
+(3000) - Santa Fe, Pcia de Santa Fe
+SANTA FE
+ARGENTINA
+IVA: RESPONSABLE INSCRIPTO CUIT: 30-69243266-1
+Condición de Venta:30 DIAS Vencimiento: 16/10/2026
+Descripcion Total
+Por servicios profesionales Banco de Santa Fe - servicio Agosto - Proyecto Individuos 112.889.719,51
+Moneda: PS PESOS
+Subtotal: IVA: Total:
+21.00%
+112.889.719,51 23.706.841,10 0,00 0,00 136.596.560,61
+Son PESOS: Ciento treinta y seis millones quinientos noventa y seis mil quinientos sesenta con sesenta y uno Centavos
+EXCEDIDO EL PLAZO DE LA CONDICIÓN DE VENTA, ESTA FACTURA DEVENGARA UN INTERÉS IGUAL AL ESTABLECIDO EN PLAZA
+PARA LAS TASAS ACTIVAS.
+CAE: 86373298358866
+Vto.: 16/09/2026
+Ley N° 27440 - Art. 5. Inc. i) En el texto de la “Factura de Crédito Electrónica MiPyMEs” deberá expresarse que ésta se considerará aceptada si, al vencimiento del plazo
+de treinta (30) días corridos desde su recepción en el domicilio fiscal electrónico del comprador o locatario, no se hubiera registrado su rechazo total o su aceptación;
+y que si, al vencimiento del citado plazo no se hubiera registrado la cancelación, se considerará que la misma constituye título ejecutivo, en los términos del artículo
+523 del Código Procesal Civil y Comercial de la Nación y concordantes. Asimismo, la “Factura de Crédito Electrónica MiPyMEs” deberá expresar que su aceptación, expresa o
+tácita, implicará la plena conformidad para la transferencia de la información contenida en el documento desde el “Registro de Facturas Electrónicas MiPyMEs” a terceros,
+en caso de que el vendedor o locador optase por su cesión, transmisión o negociación.
+CCO9200-CCO9200AJ6C.QRP - v1.0
+#### FILE 1409169330335666513.PDF pages=1
+A
+FACTURA
+COD.01
+N° 0004- 00004155
+Fecha: 16/09/2026
+ORIGINAL
+C.U.I.T.: 30-70946836-3
+ING.BRUTOS.: 30-70946836-3
+Pragma Tecnología y Desarrollo S.R.L. INICIO DE ACTIVIDADES: 01/12/2005
+San Martín 550 - 1º Piso - CABA
+BANCO SAN JUAN S.A.
+Av Ignacio de la Roza 85 Oeste
+(5400) - San Juan, Provincia de San Juan
+SAN JUAN
+ARGENTINA
+IVA: RESPONSABLE INSCRIPTO CUIT: 30-50000944-2
+Condición de Venta:30 DIAS Vencimiento: 16/10/2026
+Descripcion Total
+Por servicios profesionales Banco de San Juan - servicio Agosto 2026 - Proyecto Pagos 1.713.174,40
+Moneda: PS PESOS
+Subtotal: IVA: Total:
+21.00%
+1.713.174,40 359.766,62 0,00 0,00 2.072.941,02
+Son PESOS: Dos millones setenta y dos mil novecientos cuarenta y uno con dos Centavos
+EXCEDIDO EL PLAZO DE LA CONDICIÓN DE VENTA, ESTA FACTURA DEVENGARA UN INTERÉS IGUAL AL ESTABLECIDO EN PLAZA
+PARA LAS TASAS ACTIVAS.
+CAE: 86373331841795
+Vto.: 26/09/2026
+CCO9200-CCO9200AJ6D.QRP - v1.0
+#### FILE 1409222106893703714.PDF pages=1
+A
+FACTURA FCE A
+COD.201
+N° 0004- 00006756
+Fecha: 16/09/2026
+ORIGINAL
+C.U.I.T.: 30-70946836-3
+ING.BRUTOS.: 30-70946836-3
+Pragma Tecnología y Desarrollo S.R.L. INICIO DE ACTIVIDADES: 01/12/2005
+CBU: 0720087820000001371240
+San Martín 550 - 1º Piso - CABA
+BANCO SANTA CRUZ S.A. Fecha de Vto: 16/10/2026
+Av. Roca 812 Cmp Vinculado: 16/10/2026
+(9400) - Río Gallegos, Provincia de Santa Cruz
+SANTA CRUZ
+ARGENTINA
+IVA: RESPONSABLE INSCRIPTO CUIT: 30-50009880-1
+Condición de Venta:30 DIAS Vencimiento: 16/10/2026
+Descripcion Total
+Por servicios profesionales. Banco de Santa Cruz - servicio Agosto- Proyecto Individuos 17.612.493,83
+Moneda: PS PESOS
+Subtotal: IVA: Total:
+21.00%
+17.612.493,83 3.698.623,70 0,00 0,00 21.311.117,53
+Son PESOS: Veintiun millones trescientos once mil ciento diecisiete con cincuenta y tres Centavos
+EXCEDIDO EL PLAZO DE LA CONDICIÓN DE VENTA, ESTA FACTURA DEVENGARA UN INTERÉS IGUAL AL ESTABLECIDO EN PLAZA
+PARA LAS TASAS ACTIVAS.
+CAE: 86373331846952
+Vto.: 16/09/2026
+Ley N° 27440 - Art. 5. Inc. i) En el texto de la “Factura de Crédito Electrónica MiPyMEs” deberá expresarse que ésta se considerará aceptada si, al vencimiento del plazo
+de treinta (30) días corridos desde su recepción en el domicilio fiscal electrónico del comprador o locatario, no se hubiera registrado su rechazo total o su aceptación;
+y que si, al vencimiento del citado plazo no se hubiera registrado la cancelación, se considerará que la misma constituye título ejecutivo, en los términos del artículo
+523 del Código Procesal Civil y Comercial de la Nación y concordantes. Asimismo, la “Factura de Crédito Electrónica MiPyMEs” deberá expresar que su aceptación, expresa o
+tácita, implicará la plena conformidad para la transferencia de la información contenida en el documento desde el “Registro de Facturas Electrónicas MiPyMEs” a terceros,
+en caso de que el vendedor o locador optase por su cesión, transmisión o negociación.
+CCO9200-CCO9200AJ6C.QRP - v1.0
+#### FILE 1409222106893789499.PDF pages=1
+A
+FACTURA
+COD.01
+N° 0004- 00004154
+Fecha: 16/09/2026
+ORIGINAL
+C.U.I.T.: 30-70946836-3
+ING.BRUTOS.: 30-70946836-3
+Pragma Tecnología y Desarrollo S.R.L. INICIO DE ACTIVIDADES: 01/12/2005
+San Martín 550 - 1º Piso - CABA
+NUEVO BANCO ENTRE RIOS S.A.
+Monte Caseros 128
+(3100) - Paraná, Provincia de Entre Ríos
+ENTRE RIOS
+ARGENTINA
+IVA: RESPONSABLE INSCRIPTO CUIT: 33-70799551-9
+Condición de Venta:30 DIAS Vencimiento: 16/10/2026
+Descripcion Total
+Por servicios profesionales Banco de Entre Ríos - servicio Agosto 2026 - Proyecto Pagos 4.160.566,40
+Moneda: PS PESOS
+Subtotal: IVA: Total:
+21.00%
+4.160.566,40 873.718,94 0,00 0,00 5.034.285,34
+Son PESOS: Cinco millones treinta y cuatro mil doscientos ochenta y cinco con treinta y cuatro Centavos
+EXCEDIDO EL PLAZO DE LA CONDICIÓN DE VENTA, ESTA FACTURA DEVENGARA UN INTERÉS IGUAL AL ESTABLECIDO EN PLAZA
+PARA LAS TASAS ACTIVAS.
+CAE: 86373331841708
+Vto.: 26/09/2026
+CCO9200-CCO9200AJ6D.QRP - v1.0
+#### FILE 1409222106893799764.PDF pages=1
+A
+FACTURA FCE A
+COD.201
+N° 0004- 00006755
+Fecha: 16/09/2026
+ORIGINAL
+C.U.I.T.: 30-70946836-3
+ING.BRUTOS.: 30-70946836-3
+Pragma Tecnología y Desarrollo S.R.L. INICIO DE ACTIVIDADES: 01/12/2005
+CBU: 0720087820000001371240
+San Martín 550 - 1º Piso - CABA
+BANCO SAN JUAN S.A. Fecha de Vto: 16/10/2026
+Av Ignacio de la Roza 85 Oeste Cmp Vinculado: 16/10/2026
+(5400) - San Juan, Provincia de San Juan
+SAN JUAN
+ARGENTINA
+IVA: RESPONSABLE INSCRIPTO CUIT: 30-50000944-2
+Condición de Venta:30 DIAS Vencimiento: 16/10/2026
+Descripcion Total
+Por servicios profesionales. Banco de San Juan - servicio Agosto- Proyecto Individuos 23.341.859,30
+Moneda: PS PESOS
+Subtotal: IVA: Total:
+21.00%
+23.341.859,30 4.901.790,45 0,00 0,00 28.243.649,75
+Son PESOS: Veintiocho millones doscientos cuarenta y tres mil seiscientos cuarenta y nueve con setenta y cinco Centavos
+EXCEDIDO EL PLAZO DE LA CONDICIÓN DE VENTA, ESTA FACTURA DEVENGARA UN INTERÉS IGUAL AL ESTABLECIDO EN PLAZA
+PARA LAS TASAS ACTIVAS.
+CAE: 86373298367114
+Vto.: 16/09/2026
+Ley N° 27440 - Art. 5. Inc. i) En el texto de la “Factura de Crédito Electrónica MiPyMEs” deberá expresarse que ésta se considerará aceptada si, al vencimiento del plazo
+de treinta (30) días corridos desde su recepción en el domicilio fiscal electrónico del comprador o locatario, no se hubiera registrado su rechazo total o su aceptación;
+y que si, al vencimiento del citado plazo no se hubiera registrado la cancelación, se considerará que la misma constituye título ejecutivo, en los términos del artículo
+523 del Código Procesal Civil y Comercial de la Nación y concordantes. Asimismo, la “Factura de Crédito Electrónica MiPyMEs” deberá expresar que su aceptación, expresa o
+tácita, implicará la plena conformidad para la transferencia de la información contenida en el documento desde el “Registro de Facturas Electrónicas MiPyMEs” a terceros,
+en caso de que el vendedor o locador optase por su cesión, transmisión o negociación.
+CCO9200-CCO9200AJ6C.QRP - v1.0
+#### FILE 1409239699079833914.PDF pages=1
+A
+FACTURA FCE A
+COD.201
+N° 0004- 00006754
+Fecha: 16/09/2026
+ORIGINAL
+C.U.I.T.: 30-70946836-3
+ING.BRUTOS.: 30-70946836-3
+Pragma Tecnología y Desarrollo S.R.L. INICIO DE ACTIVIDADES: 01/12/2005
+CBU: 0720087820000001371240
+San Martín 550 - 1º Piso - CABA
+NUEVO BANCO ENTRE RIOS S.A. Fecha de Vto: 16/10/2026
+Monte Caseros 128 Cmp Vinculado: 16/10/2026
+(3100) - Paraná, Provincia de Entre Ríos
+ENTRE RIOS
+ARGENTINA
+IVA: RESPONSABLE INSCRIPTO CUIT: 33-70799551-9
+Condición de Venta:30 DIAS Vencimiento: 16/10/2026
+Descripcion Total
+Por servicios profesionales Banco de Entre Ríos - servicio Agosto - Proyecto Individuos 58.354.648,24
+Moneda: PS PESOS
+Subtotal: IVA: Total:
+21.00%
+58.354.648,24 12.254.476,13 0,00 0,00 70.609.124,37
+Son PESOS: Setenta millones seiscientos nueve mil ciento veinticuatro con treinta y siete Centavos
+EXCEDIDO EL PLAZO DE LA CONDICIÓN DE VENTA, ESTA FACTURA DEVENGARA UN INTERÉS IGUAL AL ESTABLECIDO EN PLAZA
+PARA LAS TASAS ACTIVAS.
+CAE: 86373298362368
+Vto.: 16/09/2026
+Ley N° 27440 - Art. 5. Inc. i) En el texto de la “Factura de Crédito Electrónica MiPyMEs” deberá expresarse que ésta se considerará aceptada si, al vencimiento del plazo
+de treinta (30) días corridos desde su recepción en el domicilio fiscal electrónico del comprador o locatario, no se hubiera registrado su rechazo total o su aceptación;
+y que si, al vencimiento del citado plazo no se hubiera registrado la cancelación, se considerará que la misma constituye título ejecutivo, en los términos del artículo
+523 del Código Procesal Civil y Comercial de la Nación y concordantes. Asimismo, la “Factura de Crédito Electrónica MiPyMEs” deberá expresar que su aceptación, expresa o
+tácita, implicará la plena conformidad para la transferencia de la información contenida en el documento desde el “Registro de Facturas Electrónicas MiPyMEs” a terceros,
+en caso de que el vendedor o locador optase por su cesión, transmisión o negociación.
+CCO9200-CCO9200AJ6C.QRP - v1.0
+#### FILE 1409257291265644099.PDF pages=1
+A
+FACTURA FCE A
+COD.201
+N° 0004- 00006761
+Fecha: 16/09/2026
+ORIGINAL
+C.U.I.T.: 30-70946836-3
+ING.BRUTOS.: 30-70946836-3
+Pragma Tecnología y Desarrollo S.R.L. INICIO DE ACTIVIDADES: 01/12/2005
+CBU: 0720087820000001371240
+San Martín 550 - 1º Piso - CABA
+NUEVO BANCO SANTA FE S.A. Fecha de Vto: 16/10/2026
+Tucumán 2545 - 2P Cmp Vinculado: 16/10/2026
+(3000) - Santa Fe, Pcia de Santa Fe
+SANTA FE
+ARGENTINA
+IVA: RESPONSABLE INSCRIPTO CUIT: 30-69243266-1
+Condición de Venta:30 DIAS Vencimiento: 16/10/2026
+Descripcion Total
+Por servicios profesionales Banco de Santa Fe -servicio Agosto 2026 - Proyecto Biocatch 8.476.419,08
+Moneda: PS PESOS
+Subtotal: IVA: Total:
+21.00%
+8.476.419,08 1.780.048,01 0,00 0,00 10.256.467,09
+Son PESOS: Diez millones doscientos cincuenta y seis mil cuatrocientos sesenta y siete con nueve Centavos
+EXCEDIDO EL PLAZO DE LA CONDICIÓN DE VENTA, ESTA FACTURA DEVENGARA UN INTERÉS IGUAL AL ESTABLECIDO EN PLAZA
+PARA LAS TASAS ACTIVAS.
+CAE: 86373331865444
+Vto.: 16/09/2026
+Ley N° 27440 - Art. 5. Inc. i) En el texto de la “Factura de Crédito Electrónica MiPyMEs” deberá expresarse que ésta se considerará aceptada si, al vencimiento del plazo
+de treinta (30) días corridos desde su recepción en el domicilio fiscal electrónico del comprador o locatario, no se hubiera registrado su rechazo total o su aceptación;
+y que si, al vencimiento del citado plazo no se hubiera registrado la cancelación, se considerará que la misma constituye título ejecutivo, en los términos del artículo
+523 del Código Procesal Civil y Comercial de la Nación y concordantes. Asimismo, la “Factura de Crédito Electrónica MiPyMEs” deberá expresar que su aceptación, expresa o
+tácita, implicará la plena conformidad para la transferencia de la información contenida en el documento desde el “Registro de Facturas Electrónicas MiPyMEs” a terceros,
+en caso de que el vendedor o locador optase por su cesión, transmisión o negociación.
+CCO9200-CCO9200AJ6C.QRP - v1.0
+#### FILE 1409274883451836961.PDF pages=1
+A
+FACTURA FCE A
+COD.201
+N° 0004- 00006760
+Fecha: 16/09/2026
+ORIGINAL
+C.U.I.T.: 30-70946836-3
+ING.BRUTOS.: 30-70946836-3
+Pragma Tecnología y Desarrollo S.R.L. INICIO DE ACTIVIDADES: 01/12/2005
+CBU: 0720087820000001371240
+San Martín 550 - 1º Piso - CABA
+BANCO SANTA CRUZ S.A. Fecha de Vto: 16/10/2026
+Av. Roca 812 Cmp Vinculado: 16/10/2026
+(9400) - Río Gallegos, Provincia de Santa Cruz
+SANTA CRUZ
+ARGENTINA
+IVA: RESPONSABLE INSCRIPTO CUIT: 30-50009880-1
+Condición de Venta:30 DIAS Vencimiento: 16/10/2026
+Descripcion Total
+Por servicios profesionales Banco de Santa Cruz - servicio Agosto 26 - Proyecto Empresas Plataforma / 10.502.908,33
+Estabilización / Negocio /Inversiones/Financiación
+Moneda: PS PESOS
+Subtotal: IVA: Total:
+21.00%
+10.502.908,33 2.205.610,75 0,00 0,00 12.708.519,08
+Son PESOS: Doce millones setecientos ocho mil quinientos diecinueve con ocho Centavos
+EXCEDIDO EL PLAZO DE LA CONDICIÓN DE VENTA, ESTA FACTURA DEVENGARA UN INTERÉS IGUAL AL ESTABLECIDO EN PLAZA
+PARA LAS TASAS ACTIVAS.
+CAE: 86373331862292
+Vto.: 16/09/2026
+Ley N° 27440 - Art. 5. Inc. i) En el texto de la “Factura de Crédito Electrónica MiPyMEs” deberá expresarse que ésta se considerará aceptada si, al vencimiento del plazo
+de treinta (30) días corridos desde su recepción en el domicilio fiscal electrónico del comprador o locatario, no se hubiera registrado su rechazo total o su aceptación;
+y que si, al vencimiento del citado plazo no se hubiera registrado la cancelación, se considerará que la misma constituye título ejecutivo, en los términos del artículo
+523 del Código Procesal Civil y Comercial de la Nación y concordantes. Asimismo, la “Factura de Crédito Electrónica MiPyMEs” deberá expresar que su aceptación, expresa o
+tácita, implicará la plena conformidad para la transferencia de la información contenida en el documento desde el “Registro de Facturas Electrónicas MiPyMEs” a terceros,
+en caso de que el vendedor o locador optase por su cesión, transmisión o negociación.
+CCO9200-CCO9200AJ6C.QRP - v1.0
+#### FILE 1409292475637732929.PDF pages=1
+A
+FACTURA FCE A
+COD.201
+N° 0004- 00006762
+Fecha: 16/09/2026
+ORIGINAL
+C.U.I.T.: 30-70946836-3
+ING.BRUTOS.: 30-70946836-3
+Pragma Tecnología y Desarrollo S.R.L. INICIO DE ACTIVIDADES: 01/12/2005
+CBU: 0720087820000001371240
+San Martín 550 - 1º Piso - CABA
+NUEVO BANCO SANTA FE S.A. Fecha de Vto: 16/10/2026
+Tucumán 2545 - 2P Cmp Vinculado: 16/10/2026
+(3000) - Santa Fe, Pcia de Santa Fe
+SANTA FE
+ARGENTINA
+IVA: RESPONSABLE INSCRIPTO CUIT: 30-69243266-1
+Condición de Venta:30 DIAS Vencimiento: 16/10/2026
+Descripcion Total
+Por servicios profesionales Banco de Santa Fe -servicio Agosto 2026 - Proyecto Pagos 4.894.784,00
+Moneda: PS PESOS
+Subtotal: IVA: Total:
+21.00%
+4.894.784,00 1.027.904,64 0,00 0,00 5.922.688,64
+Son PESOS: Cinco millones novecientos veintidos mil seiscientos ochenta y ocho con sesenta y cuatro Centavos
+EXCEDIDO EL PLAZO DE LA CONDICIÓN DE VENTA, ESTA FACTURA DEVENGARA UN INTERÉS IGUAL AL ESTABLECIDO EN PLAZA
+PARA LAS TASAS ACTIVAS.
+CAE: 86373331868361
+Vto.: 16/09/2026
+Ley N° 27440 - Art. 5. Inc. i) En el texto de la “Factura de Crédito Electrónica MiPyMEs” deberá expresarse que ésta se considerará aceptada si, al vencimiento del plazo
+de treinta (30) días corridos desde su recepción en el domicilio fiscal electrónico del comprador o locatario, no se hubiera registrado su rechazo total o su aceptación;
+y que si, al vencimiento del citado plazo no se hubiera registrado la cancelación, se considerará que la misma constituye título ejecutivo, en los términos del artículo
+523 del Código Procesal Civil y Comercial de la Nación y concordantes. Asimismo, la “Factura de Crédito Electrónica MiPyMEs” deberá expresar que su aceptación, expresa o
+tácita, implicará la plena conformidad para la transferencia de la información contenida en el documento desde el “Registro de Facturas Electrónicas MiPyMEs” a terceros,
+en caso de que el vendedor o locador optase por su cesión, transmisión o negociación.
+CCO9200-CCO9200AJ6C.QRP - v1.0
+#### FILE 1409327660009970208.PDF pages=1
+A
+FACTURA
+COD.01
+N° 0004- 00004153
+Fecha: 16/09/2026
+ORIGINAL
+C.U.I.T.: 30-70946836-3
+ING.BRUTOS.: 30-70946836-3
+Pragma Tecnología y Desarrollo S.R.L. INICIO DE ACTIVIDADES: 01/12/2005
+San Martín 550 - 1º Piso - CABA
+BANCO SANTA CRUZ S.A.
+Av. Roca 812
+(9400) - Río Gallegos, Provincia de Santa Cruz
+SANTA CRUZ
+ARGENTINA
+IVA: RESPONSABLE INSCRIPTO CUIT: 30-50009880-1
+Condición de Venta:30 DIAS Vencimiento: 16/10/2026
+Descripcion Total
+Por servicios profesionales Banco de Santa Cruz - servicio Agosto 2026 - Proyecto Biocatch 1.659.490,87
+Moneda: PS PESOS
+Subtotal: IVA: Total:
+21.00%
+1.659.490,87 348.493,08 0,00 0,00 2.007.983,95
+Son PESOS: Dos millones siete mil novecientos ochenta y tres con noventa y cinco Centavos
+EXCEDIDO EL PLAZO DE LA CONDICIÓN DE VENTA, ESTA FACTURA DEVENGARA UN INTERÉS IGUAL AL ESTABLECIDO EN PLAZA
+PARA LAS TASAS ACTIVAS.
+CAE: 86373331841648
+Vto.: 26/09/2026
+CCO9200-CCO9200AJ6D.QRP - v1.0
+#### FILE 1409327660010055993.PDF pages=1
+A
+FACTURA FCE A
+COD.201
+N° 0004- 00006758
+Fecha: 16/09/2026
+ORIGINAL
+C.U.I.T.: 30-70946836-3
+ING.BRUTOS.: 30-70946836-3
+Pragma Tecnología y Desarrollo S.R.L. INICIO DE ACTIVIDADES: 01/12/2005
+CBU: 0720087820000001371240
+San Martín 550 - 1º Piso - CABA
+NUEVO BANCO ENTRE RIOS S.A. Fecha de Vto: 16/10/2026
+Monte Caseros 128 Cmp Vinculado: 16/10/2026
+(3100) - Paraná, Provincia de Entre Ríos
+ENTRE RIOS
+ARGENTINA
+IVA: RESPONSABLE INSCRIPTO CUIT: 33-70799551-9
+Condición de Venta:30 DIAS Vencimiento: 16/10/2026
+Descripcion Total
+Por servicios profesionales Banco de Entre Ríos - servicio Agosto 26- Proyecto Empresas Plataforma / 34.798.792,66
+Estabilización / Negocio /Inversiones/Financiación
+Moneda: PS PESOS
+Subtotal: IVA: Total:
+21.00%
+34.798.792,66 7.307.746,46 0,00 0,00 42.106.539,12
+Son PESOS: Cuarenta y dos millones ciento seis mil quinientos treinta y nueve con doce Centavos
+EXCEDIDO EL PLAZO DE LA CONDICIÓN DE VENTA, ESTA FACTURA DEVENGARA UN INTERÉS IGUAL AL ESTABLECIDO EN PLAZA
+PARA LAS TASAS ACTIVAS.
+CAE: 86373331855771
+Vto.: 16/09/2026
+Ley N° 27440 - Art. 5. Inc. i) En el texto de la “Factura de Crédito Electrónica MiPyMEs” deberá expresarse que ésta se considerará aceptada si, al vencimiento del plazo
+de treinta (30) días corridos desde su recepción en el domicilio fiscal electrónico del comprador o locatario, no se hubiera registrado su rechazo total o su aceptación;
+y que si, al vencimiento del citado plazo no se hubiera registrado la cancelación, se considerará que la misma constituye título ejecutivo, en los términos del artículo
+523 del Código Procesal Civil y Comercial de la Nación y concordantes. Asimismo, la “Factura de Crédito Electrónica MiPyMEs” deberá expresar que su aceptación, expresa o
+tácita, implicará la plena conformidad para la transferencia de la información contenida en el documento desde el “Registro de Facturas Electrónicas MiPyMEs” a terceros,
+en caso de que el vendedor o locador optase por su cesión, transmisión o negociación.
+CCO9200-CCO9200AJ6C.QRP - v1.0
+#### FILE 1424826375979092879.PDF pages=1
+A
+FACTURA FCE A
+COD.201
+N° 0004- 00006900
+Fecha: 11/11/2026
+ORIGINAL
+C.U.I.T.: 30-70946836-3
+ING.BRUTOS.: 30-70946836-3
+Pragma Tecnología y Desarrollo S.R.L. INICIO DE ACTIVIDADES: 01/12/2005
+CBU: 0720087820000001371240
+San Martín 550 - 1º Piso - CABA
+BANCO SAN JUAN S.A. Fecha de Vto: 11/12/2026
+Av Ignacio de la Roza 85 Oeste Cmp Vinculado: 11/12/2026
+(5400) - San Juan, Provincia de San Juan
+SAN JUAN
+ARGENTINA
+IVA: RESPONSABLE INSCRIPTO CUIT: 30-50000944-2
+Condición de Venta:30 DIAS Vencimiento: 11/12/2026
+Descripcion Total
+Por servicios profesionales Banco de San Juan - servicio Septiembre- Proyecto Individuos 16.428.000,17
+Moneda: PS PESOS
+Subtotal: IVA: Total:
+21.00%
+16.428.000,17 3.449.880,04 0,00 0,00 19.877.880,21
+Son PESOS: Diecinueve millones ochocientos setenta y siete mil ochocientos ochenta con veintiuno Centavos
+EXCEDIDO EL PLAZO DE LA CONDICIÓN DE VENTA, ESTA FACTURA DEVENGARA UN INTERÉS IGUAL AL ESTABLECIDO EN PLAZA
+PARA LAS TASAS ACTIVAS.
+CAE: 86452198696329
+Vto.: 11/11/2026
+Ley N° 27440 - Art. 5. Inc. i) En el texto de la “Factura de Crédito Electrónica MiPyMEs” deberá expresarse que ésta se considerará aceptada si, al vencimiento del plazo
+de treinta (30) días corridos desde su recepción en el domicilio fiscal electrónico del comprador o locatario, no se hubiera registrado su rechazo total o su aceptación;
+y que si, al vencimiento del citado plazo no se hubiera registrado la cancelación, se considerará que la misma constituye título ejecutivo, en los términos del artículo
+523 del Código Procesal Civil y Comercial de la Nación y concordantes. Asimismo, la “Factura de Crédito Electrónica MiPyMEs” deberá expresar que su aceptación, expresa o
+tácita, implicará la plena conformidad para la transferencia de la información contenida en el documento desde el “Registro de Facturas Electrónicas MiPyMEs” a terceros,
+en caso de que el vendedor o locador optase por su cesión, transmisión o negociación.
+CCO9200-CCO9200AJ6C.QRP - v1.0
+#### FILE 1424826375979804528.PDF pages=1
+A
+FACTURA FCE A
+COD.201
+N° 0004- 00006899
+Fecha: 11/11/2026
+ORIGINAL
+C.U.I.T.: 30-70946836-3
+ING.BRUTOS.: 30-70946836-3
+Pragma Tecnología y Desarrollo S.R.L. INICIO DE ACTIVIDADES: 01/12/2005
+CBU: 0720087820000001371240
+San Martín 550 - 1º Piso - CABA
+NUEVO BANCO ENTRE RIOS S.A. Fecha de Vto: 11/12/2026
+Monte Caseros 128 Cmp Vinculado: 11/12/2026
+(3100) - Paraná, Provincia de Entre Ríos
+ENTRE RIOS
+ARGENTINA
+IVA: RESPONSABLE INSCRIPTO CUIT: 33-70799551-9
+Condición de Venta:30 DIAS Vencimiento: 11/12/2026
+Descripcion Total
+Por servicios profesionales Banco de Entre Ríos - servicio Septiembre - Proyecto Individuos 41.070.000,42
+Moneda: PS PESOS
+Subtotal: IVA: Total:
+21.00%
+41.070.000,42 8.624.700,09 0,00 0,00 49.694.700,51
+Son PESOS: Cuarenta y nueve millones seiscientos noventa y cuatro mil setecientos con cincuenta y uno Centavos
+EXCEDIDO EL PLAZO DE LA CONDICIÓN DE VENTA, ESTA FACTURA DEVENGARA UN INTERÉS IGUAL AL ESTABLECIDO EN PLAZA
+PARA LAS TASAS ACTIVAS.
+CAE: 86452198693135
+Vto.: 11/11/2026
+Ley N° 27440 - Art. 5. Inc. i) En el texto de la “Factura de Crédito Electrónica MiPyMEs” deberá expresarse que ésta se considerará aceptada si, al vencimiento del plazo
+de treinta (30) días corridos desde su recepción en el domicilio fiscal electrónico del comprador o locatario, no se hubiera registrado su rechazo total o su aceptación;
+y que si, al vencimiento del citado plazo no se hubiera registrado la cancelación, se considerará que la misma constituye título ejecutivo, en los términos del artículo
+523 del Código Procesal Civil y Comercial de la Nación y concordantes. Asimismo, la “Factura de Crédito Electrónica MiPyMEs” deberá expresar que su aceptación, expresa o
+tácita, implicará la plena conformidad para la transferencia de la información contenida en el documento desde el “Registro de Facturas Electrónicas MiPyMEs” a terceros,
+en caso de que el vendedor o locador optase por su cesión, transmisión o negociación.
+CCO9200-CCO9200AJ6C.QRP - v1.0
+#### FILE 1424826375979985893.PDF pages=1
+A
+FACTURA FCE A
+COD.201
+N° 0004- 00006901
+Fecha: 11/11/2026
+ORIGINAL
+C.U.I.T.: 30-70946836-3
+ING.BRUTOS.: 30-70946836-3
+Pragma Tecnología y Desarrollo S.R.L. INICIO DE ACTIVIDADES: 01/12/2005
+CBU: 0720087820000001371240
+San Martín 550 - 1º Piso - CABA
+BANCO SANTA CRUZ S.A. Fecha de Vto: 11/12/2026
+Av. Roca 812 Cmp Vinculado: 11/12/2026
+(9400) - Río Gallegos, Provincia de Santa Cruz
+SANTA CRUZ
+ARGENTINA
+IVA: RESPONSABLE INSCRIPTO CUIT: 30-50009880-1
+Condición de Venta:30 DIAS Vencimiento: 11/12/2026
+Descripcion Total
+Por servicios profesionales Banco de Santa Cruz - servicio Septiembre- Proyecto Individuos 12.395.672,86
+Moneda: PS PESOS
+Subtotal: IVA: Total:
+21.00%
+12.395.672,86 2.603.091,30 0,00 0,00 14.998.764,16
+Son PESOS: Catorce millones novecientos noventa y ocho mil setecientos sesenta y cuatro con dieciseis Centavos
+EXCEDIDO EL PLAZO DE LA CONDICIÓN DE VENTA, ESTA FACTURA DEVENGARA UN INTERÉS IGUAL AL ESTABLECIDO EN PLAZA
+PARA LAS TASAS ACTIVAS.
+CAE: 86452198698965
+Vto.: 11/11/2026
+Ley N° 27440 - Art. 5. Inc. i) En el texto de la “Factura de Crédito Electrónica MiPyMEs” deberá expresarse que ésta se considerará aceptada si, al vencimiento del plazo
+de treinta (30) días corridos desde su recepción en el domicilio fiscal electrónico del comprador o locatario, no se hubiera registrado su rechazo total o su aceptación;
+y que si, al vencimiento del citado plazo no se hubiera registrado la cancelación, se considerará que la misma constituye título ejecutivo, en los términos del artículo
+523 del Código Procesal Civil y Comercial de la Nación y concordantes. Asimismo, la “Factura de Crédito Electrónica MiPyMEs” deberá expresar que su aceptación, expresa o
+tácita, implicará la plena conformidad para la transferencia de la información contenida en el documento desde el “Registro de Facturas Electrónicas MiPyMEs” a terceros,
+en caso de que el vendedor o locador optase por su cesión, transmisión o negociación.
+CCO9200-CCO9200AJ6C.QRP - v1.0
+#### FILE 1424843968165848941.PDF pages=1
+A
+FACTURA FCE A
+COD.201
+N° 0004- 00006907
+Fecha: 11/11/2026
+ORIGINAL
+C.U.I.T.: 30-70946836-3
+ING.BRUTOS.: 30-70946836-3
+Pragma Tecnología y Desarrollo S.R.L. INICIO DE ACTIVIDADES: 01/12/2005
+CBU: 0720087820000001371240
+San Martín 550 - 1º Piso - CABA
+NUEVO BANCO ENTRE RIOS S.A. Fecha de Vto: 11/12/2026
+Monte Caseros 128 Cmp Vinculado: 11/12/2026
+(3100) - Paraná, Provincia de Entre Ríos
+ENTRE RIOS
+ARGENTINA
+IVA: RESPONSABLE INSCRIPTO CUIT: 33-70799551-9
+Condición de Venta:30 DIAS Vencimiento: 11/12/2026
+Descripcion Total
+Por servicios profesionales Banco de Entre Ríos - servicio Septiembre 26- Proyecto Empresas 19.687.739,10
+Cross/Cross utomatización/BAU OBE /COMEX
+Moneda: PS PESOS
+Subtotal: IVA: Total:
+21.00%
+19.687.739,10 4.134.425,21 0,00 0,00 23.822.164,31
+Son PESOS: Veintitres millones ochocientos veintidos mil ciento sesenta y cuatro con treinta y uno Centavos
+EXCEDIDO EL PLAZO DE LA CONDICIÓN DE VENTA, ESTA FACTURA DEVENGARA UN INTERÉS IGUAL AL ESTABLECIDO EN PLAZA
+PARA LAS TASAS ACTIVAS.
+CAE: 86452198718086
+Vto.: 11/11/2026
+Ley N° 27440 - Art. 5. Inc. i) En el texto de la “Factura de Crédito Electrónica MiPyMEs” deberá expresarse que ésta se considerará aceptada si, al vencimiento del plazo
+de treinta (30) días corridos desde su recepción en el domicilio fiscal electrónico del comprador o locatario, no se hubiera registrado su rechazo total o su aceptación;
+y que si, al vencimiento del citado plazo no se hubiera registrado la cancelación, se considerará que la misma constituye título ejecutivo, en los términos del artículo
+523 del Código Procesal Civil y Comercial de la Nación y concordantes. Asimismo, la “Factura de Crédito Electrónica MiPyMEs” deberá expresar que su aceptación, expresa o
+tácita, implicará la plena conformidad para la transferencia de la información contenida en el documento desde el “Registro de Facturas Electrónicas MiPyMEs” a terceros,
+en caso de que el vendedor o locador optase por su cesión, transmisión o negociación.
+CCO9200-CCO9200AJ6C.QRP - v1.0
+#### FILE 1424843968165989351.PDF pages=1
+A
+FACTURA FCE A
+COD.201
+N° 0004- 00006906
+Fecha: 11/11/2026
+ORIGINAL
+C.U.I.T.: 30-70946836-3
+ING.BRUTOS.: 30-70946836-3
+Pragma Tecnología y Desarrollo S.R.L. INICIO DE ACTIVIDADES: 01/12/2005
+CBU: 0720087820000001371240
+San Martín 550 - 1º Piso - CABA
+NUEVO BANCO SANTA FE S.A. Fecha de Vto: 11/12/2026
+Tucumán 2545 - 2P Cmp Vinculado: 11/12/2026
+(3000) - Santa Fe, Pcia de Santa Fe
+SANTA FE
+ARGENTINA
+IVA: RESPONSABLE INSCRIPTO CUIT: 30-69243266-1
+Condición de Venta:30 DIAS Vencimiento: 11/12/2026
+Descripcion Total
+Por servicios profesionales Banco de Santa Fe -servicio Septiembre 26- Proyecto Empresas 38.086.826,18
+Cross/Cross Automatización/BAU OBE /COMEX
+Moneda: PS PESOS
+Subtotal: IVA: Total:
+21.00%
+38.086.826,18 7.998.233,50 0,00 0,00 46.085.059,68
+Son PESOS: Cuarenta y seis millones ochenta y cinco mil cincuenta y nueve con sesenta y ocho Centavos
+EXCEDIDO EL PLAZO DE LA CONDICIÓN DE VENTA, ESTA FACTURA DEVENGARA UN INTERÉS IGUAL AL ESTABLECIDO EN PLAZA
+PARA LAS TASAS ACTIVAS.
+CAE: 86452198715821
+Vto.: 11/11/2026
+Ley N° 27440 - Art. 5. Inc. i) En el texto de la “Factura de Crédito Electrónica MiPyMEs” deberá expresarse que ésta se considerará aceptada si, al vencimiento del plazo
+de treinta (30) días corridos desde su recepción en el domicilio fiscal electrónico del comprador o locatario, no se hubiera registrado su rechazo total o su aceptación;
+y que si, al vencimiento del citado plazo no se hubiera registrado la cancelación, se considerará que la misma constituye título ejecutivo, en los términos del artículo
+523 del Código Procesal Civil y Comercial de la Nación y concordantes. Asimismo, la “Factura de Crédito Electrónica MiPyMEs” deberá expresar que su aceptación, expresa o
+tácita, implicará la plena conformidad para la transferencia de la información contenida en el documento desde el “Registro de Facturas Electrónicas MiPyMEs” a terceros,
+en caso de que el vendedor o locador optase por su cesión, transmisión o negociación.
+CCO9200-CCO9200AJ6C.QRP - v1.0
+#### FILE 1424879152538078184.PDF pages=1
+A
+FACTURA FCE A
+COD.201
+N° 0004- 00006905
+Fecha: 11/11/2026
+ORIGINAL
+C.U.I.T.: 30-70946836-3
+ING.BRUTOS.: 30-70946836-3
+Pragma Tecnología y Desarrollo S.R.L. INICIO DE ACTIVIDADES: 01/12/2005
+CBU: 0720087820000001371240
+San Martín 550 - 1º Piso - CABA
+NUEVO BANCO SANTA FE S.A. Fecha de Vto: 11/12/2026
+Tucumán 2545 - 2P Cmp Vinculado: 11/12/2026
+(3000) - Santa Fe, Pcia de Santa Fe
+SANTA FE
+ARGENTINA
+IVA: RESPONSABLE INSCRIPTO CUIT: 30-69243266-1
+Condición de Venta:30 DIAS Vencimiento: 11/12/2026
+Descripcion Total
+Por servicios profesionales Banco de Santa Fe -servicio Septiembre 2026 - Proyecto Biocatch 8.476.419,08
+Moneda: PS PESOS
+Subtotal: IVA: Total:
+21.00%
+8.476.419,08 1.780.048,01 0,00 0,00 10.256.467,09
+Son PESOS: Diez millones doscientos cincuenta y seis mil cuatrocientos sesenta y siete con nueve Centavos
+EXCEDIDO EL PLAZO DE LA CONDICIÓN DE VENTA, ESTA FACTURA DEVENGARA UN INTERÉS IGUAL AL ESTABLECIDO EN PLAZA
+PARA LAS TASAS ACTIVAS.
+CAE: 86452198712111
+Vto.: 11/11/2026
+Ley N° 27440 - Art. 5. Inc. i) En el texto de la “Factura de Crédito Electrónica MiPyMEs” deberá expresarse que ésta se considerará aceptada si, al vencimiento del plazo
+de treinta (30) días corridos desde su recepción en el domicilio fiscal electrónico del comprador o locatario, no se hubiera registrado su rechazo total o su aceptación;
+y que si, al vencimiento del citado plazo no se hubiera registrado la cancelación, se considerará que la misma constituye título ejecutivo, en los términos del artículo
+523 del Código Procesal Civil y Comercial de la Nación y concordantes. Asimismo, la “Factura de Crédito Electrónica MiPyMEs” deberá expresar que su aceptación, expresa o
+tácita, implicará la plena conformidad para la transferencia de la información contenida en el documento desde el “Registro de Facturas Electrónicas MiPyMEs” a terceros,
+en caso de que el vendedor o locador optase por su cesión, transmisión o negociación.
+CCO9200-CCO9200AJ6C.QRP - v1.0
+#### FILE 1424879152538119140.PDF pages=1
+A
+FACTURA FCE A
+COD.201
+N° 0004- 00006909
+Fecha: 11/11/2026
+ORIGINAL
+C.U.I.T.: 30-70946836-3
+ING.BRUTOS.: 30-70946836-3
+Pragma Tecnología y Desarrollo S.R.L. INICIO DE ACTIVIDADES: 01/12/2005
+CBU: 0720087820000001371240
+San Martín 550 - 1º Piso - CABA
+BANCO SANTA CRUZ S.A. Fecha de Vto: 11/12/2026
+Av. Roca 812 Cmp Vinculado: 11/12/2026
+(9400) - Río Gallegos, Provincia de Santa Cruz
+SANTA CRUZ
+ARGENTINA
+IVA: RESPONSABLE INSCRIPTO CUIT: 30-50009880-1
+Condición de Venta:30 DIAS Vencimiento: 11/12/2026
+Descripcion Total
+Por servicios profeionales Banco de Santa Cruz - servicio Septiembre 26 - Proyecto Empresas 5.942.117,62
+Cross/Cross Automatización/BAU OBE /COMEX
+Moneda: PS PESOS
+Subtotal: IVA: Total:
+21.00%
+5.942.117,62 1.247.844,70 0,00 0,00 7.189.962,32
+Son PESOS: Siete millones ciento ochenta y nueve mil novecientos sesenta y dos con treinta y dos Centavos
+EXCEDIDO EL PLAZO DE LA CONDICIÓN DE VENTA, ESTA FACTURA DEVENGARA UN INTERÉS IGUAL AL ESTABLECIDO EN PLAZA
+PARA LAS TASAS ACTIVAS.
+CAE: 86452198723445
+Vto.: 11/11/2026
+Ley N° 27440 - Art. 5. Inc. i) En el texto de la “Factura de Crédito Electrónica MiPyMEs” deberá expresarse que ésta se considerará aceptada si, al vencimiento del plazo
+de treinta (30) días corridos desde su recepción en el domicilio fiscal electrónico del comprador o locatario, no se hubiera registrado su rechazo total o su aceptación;
+y que si, al vencimiento del citado plazo no se hubiera registrado la cancelación, se considerará que la misma constituye título ejecutivo, en los términos del artículo
+523 del Código Procesal Civil y Comercial de la Nación y concordantes. Asimismo, la “Factura de Crédito Electrónica MiPyMEs” deberá expresar que su aceptación, expresa o
+tácita, implicará la plena conformidad para la transferencia de la información contenida en el documento desde el “Registro de Facturas Electrónicas MiPyMEs” a terceros,
+en caso de que el vendedor o locador optase por su cesión, transmisión o negociación.
+CCO9200-CCO9200AJ6C.QRP - v1.0
+#### FILE 1424914336909314956.PDF pages=1
+A
+FACTURA FCE A
+COD.201
+N° 0004- 00006908
+Fecha: 11/11/2026
+ORIGINAL
+C.U.I.T.: 30-70946836-3
+ING.BRUTOS.: 30-70946836-3
+Pragma Tecnología y Desarrollo S.R.L. INICIO DE ACTIVIDADES: 01/12/2005
+CBU: 0720087820000001371240
+San Martín 550 - 1º Piso - CABA
+BANCO SAN JUAN S.A. Fecha de Vto: 11/12/2026
+Av Ignacio de la Roza 85 Oeste Cmp Vinculado: 11/12/2026
+(5400) - San Juan, Provincia de San Juan
+SAN JUAN
+ARGENTINA
+IVA: RESPONSABLE INSCRIPTO CUIT: 30-50000944-2
+Condición de Venta:30 DIAS Vencimiento: 11/12/2026
+Descripcion Total
+Por servicios profesionales Banco de San Juan - servicio Septiembre 26- Proyecto 7.875.095,64
+EmpresasCross/Cross Automatización/BAU OBE /COMEX
+Moneda: PS PESOS
+Subtotal: IVA: Total:
+21.00%
+7.875.095,64 1.653.770,08 0,00 0,00 9.528.865,72
+Son PESOS: Nueve millones quinientos veintiocho mil ochocientos sesenta y cinco con setenta y dos Centavos
+EXCEDIDO EL PLAZO DE LA CONDICIÓN DE VENTA, ESTA FACTURA DEVENGARA UN INTERÉS IGUAL AL ESTABLECIDO EN PLAZA
+PARA LAS TASAS ACTIVAS.
+CAE: 86452198720971
+Vto.: 11/11/2026
+Ley N° 27440 - Art. 5. Inc. i) En el texto de la “Factura de Crédito Electrónica MiPyMEs” deberá expresarse que ésta se considerará aceptada si, al vencimiento del plazo
+de treinta (30) días corridos desde su recepción en el domicilio fiscal electrónico del comprador o locatario, no se hubiera registrado su rechazo total o su aceptación;
+y que si, al vencimiento del citado plazo no se hubiera registrado la cancelación, se considerará que la misma constituye título ejecutivo, en los términos del artículo
+523 del Código Procesal Civil y Comercial de la Nación y concordantes. Asimismo, la “Factura de Crédito Electrónica MiPyMEs” deberá expresar que su aceptación, expresa o
+tácita, implicará la plena conformidad para la transferencia de la información contenida en el documento desde el “Registro de Facturas Electrónicas MiPyMEs” a terceros,
+en caso de que el vendedor o locador optase por su cesión, transmisión o negociación.
+CCO9200-CCO9200AJ6C.QRP - v1.0
+#### FILE 1424914336910167018.PDF pages=1
+A
+FACTURA FCE A
+COD.201
+N° 0004- 00006898
+Fecha: 11/11/2026
+ORIGINAL
+C.U.I.T.: 30-70946836-3
+ING.BRUTOS.: 30-70946836-3
+Pragma Tecnología y Desarrollo S.R.L. INICIO DE ACTIVIDADES: 01/12/2005
+CBU: 0720087820000001371240
+San Martín 550 - 1º Piso - CABA
+NUEVO BANCO SANTA FE S.A. Fecha de Vto: 11/12/2026
+Tucumán 2545 - 2P Cmp Vinculado: 11/12/2026
+(3000) - Santa Fe, Pcia de Santa Fe
+SANTA FE
+ARGENTINA
+IVA: RESPONSABLE INSCRIPTO CUIT: 30-69243266-1
+Condición de Venta:30 DIAS Vencimiento: 11/12/2026
+Descripcion Total
+Por servicios profesionales Banco de Santa Fe - servicio Septiembre - Proyecto Individuos 79.451.782,63
+Moneda: PS PESOS
+Subtotal: IVA: Total:
+21.00%
+79.451.782,63 16.684.874,35 0,00 0,00 96.136.656,98
+Son PESOS: Noventa y seis millones ciento treinta y seis mil seiscientos cincuenta y seis con noventa y ocho Centavos
+EXCEDIDO EL PLAZO DE LA CONDICIÓN DE VENTA, ESTA FACTURA DEVENGARA UN INTERÉS IGUAL AL ESTABLECIDO EN PLAZA
+PARA LAS TASAS ACTIVAS.
+CAE: 86452198690721
+Vto.: 11/11/2026
+Ley N° 27440 - Art. 5. Inc. i) En el texto de la “Factura de Crédito Electrónica MiPyMEs” deberá expresarse que ésta se considerará aceptada si, al vencimiento del plazo
+de treinta (30) días corridos desde su recepción en el domicilio fiscal electrónico del comprador o locatario, no se hubiera registrado su rechazo total o su aceptación;
+y que si, al vencimiento del citado plazo no se hubiera registrado la cancelación, se considerará que la misma constituye título ejecutivo, en los términos del artículo
+523 del Código Procesal Civil y Comercial de la Nación y concordantes. Asimismo, la “Factura de Crédito Electrónica MiPyMEs” deberá expresar que su aceptación, expresa o
+tácita, implicará la plena conformidad para la transferencia de la información contenida en el documento desde el “Registro de Facturas Electrónicas MiPyMEs” a terceros,
+en caso de que el vendedor o locador optase por su cesión, transmisión o negociación.
+CCO9200-CCO9200AJ6C.QRP - v1.0
+#### FILE 1424967113468159850.PDF pages=1
+A
+FACTURA
+COD.01
+N° 0004- 00004178
+Fecha: 11/11/2026
+ORIGINAL
+C.U.I.T.: 30-70946836-3
+ING.BRUTOS.: 30-70946836-3
+Pragma Tecnología y Desarrollo S.R.L. INICIO DE ACTIVIDADES: 01/12/2005
+San Martín 550 - 1º Piso - CABA
+NUEVO BANCO ENTRE RIOS S.A.
+Monte Caseros 128
+(3100) - Paraná, Provincia de Entre Ríos
+ENTRE RIOS
+ARGENTINA
+IVA: RESPONSABLE INSCRIPTO CUIT: 33-70799551-9
+Condición de Venta:30 DIAS Vencimiento: 11/12/2026
+Descripcion Total
+Por servicios profesionales Banco de Entre Ríos - servicio Septiembre 2026 - Proyecto Biocatch 4.099.918,64
+Moneda: PS PESOS
+Subtotal: IVA: Total:
+21.00%
+4.099.918,64 860.982,91 0,00 0,00 4.960.901,55
+Son PESOS: Cuatro millones novecientos sesenta mil novecientos uno con cincuenta y cinco Centavos
+EXCEDIDO EL PLAZO DE LA CONDICIÓN DE VENTA, ESTA FACTURA DEVENGARA UN INTERÉS IGUAL AL ESTABLECIDO EN PLAZA
+PARA LAS TASAS ACTIVAS.
+CAE: 86452198686716
+Vto.: 21/11/2026
+CCO9200-CCO9200AJ6D.QRP - v1.0
+#### FILE 1425002297840430051.PDF pages=1
+A
+FACTURA
+COD.01
+N° 0004- 00004180
+Fecha: 11/11/2026
+ORIGINAL
+C.U.I.T.: 30-70946836-3
+ING.BRUTOS.: 30-70946836-3
+Pragma Tecnología y Desarrollo S.R.L. INICIO DE ACTIVIDADES: 01/12/2005
+San Martín 550 - 1º Piso - CABA
+BANCO SANTA CRUZ S.A.
+Av. Roca 812
+(9400) - Río Gallegos, Provincia de Santa Cruz
+SANTA CRUZ
+ARGENTINA
+IVA: RESPONSABLE INSCRIPTO CUIT: 30-50009880-1
+Condición de Venta:30 DIAS Vencimiento: 11/12/2026
+Descripcion Total
+Por servicios profesionales Banco de Santa Cruz - servicio Septiembre 2026 - Proyecto Biocatch 1.659.490,87
+Moneda: PS PESOS
+Subtotal: IVA: Total:
+21.00%
+1.659.490,87 348.493,08 0,00 0,00 2.007.983,95
+Son PESOS: Dos millones siete mil novecientos ochenta y tres con noventa y cinco Centavos
+EXCEDIDO EL PLAZO DE LA CONDICIÓN DE VENTA, ESTA FACTURA DEVENGARA UN INTERÉS IGUAL AL ESTABLECIDO EN PLAZA
+PARA LAS TASAS ACTIVAS.
+CAE: 86452198686790
+Vto.: 21/11/2026
+CCO9200-CCO9200AJ6D.QRP - v1.0
+#### FILE 1425090258769759114.PDF pages=1
+A
+FACTURA
+COD.01
+N° 0004- 00004179
+Fecha: 11/11/2026
+ORIGINAL
+C.U.I.T.: 30-70946836-3
+ING.BRUTOS.: 30-70946836-3
+Pragma Tecnología y Desarrollo S.R.L. INICIO DE ACTIVIDADES: 01/12/2005
+San Martín 550 - 1º Piso - CABA
+BANCO SAN JUAN S.A.
+Av Ignacio de la Roza 85 Oeste
+(5400) - San Juan, Provincia de San Juan
+SAN JUAN
+ARGENTINA
+IVA: RESPONSABLE INSCRIPTO CUIT: 30-50000944-2
+Condición de Venta:30 DIAS Vencimiento: 11/12/2026
+Descripcion Total
+Por servicios profesionales Banco de San Juan - servicio Septiembre 2026 - Proyecto Biocatch 2.033.689,80
+Moneda: PS PESOS
+Subtotal: IVA: Total:
+21.00%
+2.033.689,80 427.074,86 0,00 0,00 2.460.764,66
+Son PESOS: Dos millones cuatrocientos sesenta mil setecientos sesenta y cuatro con sesenta y seis Centavos
+EXCEDIDO EL PLAZO DE LA CONDICIÓN DE VENTA, ESTA FACTURA DEVENGARA UN INTERÉS IGUAL AL ESTABLECIDO EN PLAZA
+PARA LAS TASAS ACTIVAS.
+CAE: 86452198686761
+Vto.: 21/11/2026
+CCO9200-CCO9200AJ6D.QRP - v1.0

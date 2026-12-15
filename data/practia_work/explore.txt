@@ -1,0 +1,58 @@
+0004-00004151 FAC 16/09/2026 vto 16/10/2026 BER svc=Agosto sub=4099918.64 total=4960901.55 ok=True | Biocatch
+0004-00004153 FAC 16/09/2026 vto 16/10/2026 BSC svc=Agosto sub=1659490.87 total=2007983.95 ok=True | Biocatch
+0004-00006761 FCE 16/09/2026 vto 16/10/2026 BSF svc=Agosto sub=8476419.08 total=10256467.09 ok=True | Biocatch
+0004-00004152 FAC 16/09/2026 vto 16/10/2026 BSJ svc=Agosto sub=2033689.80 total=2460764.66 ok=True | Biocatch
+0004-00006758 FCE 16/09/2026 vto 16/10/2026 BER svc=Agosto sub=34798792.66 total=42106539.12 ok=True | Empresas Plataforma / Estabilización / Negocio /Inversiones/Financiación
+0004-00006760 FCE 16/09/2026 vto 16/10/2026 BSC svc=Agosto sub=10502908.33 total=12708519.08 ok=True | Empresas Plataforma / Estabilización / Negocio /Inversiones/Financiación
+0004-00006757 FCE 16/09/2026 vto 16/10/2026 BSF svc=Agosto sub=67319846.16 total=81457013.85 ok=True | Empresas Plataforma / Estabilización / Negocio /Inversiones/Financiación
+0004-00006759 FCE 16/09/2026 vto 16/10/2026 BSJ svc=Agosto sub=13919517.07 total=16842615.65 ok=True | Empresas Plataforma / Estabilización / Negocio /Inversiones/Financiación
+0004-00006754 FCE 16/09/2026 vto 16/10/2026 BER svc=Agosto sub=58354648.24 total=70609124.37 ok=True | Individuos
+0004-00006756 FCE 16/09/2026 vto 16/10/2026 BSC svc=Agosto sub=17612493.83 total=21311117.53 ok=True | Individuos
+0004-00006753 FCE 16/09/2026 vto 16/10/2026 BSF svc=Agosto sub=112889719.51 total=136596560.61 ok=True | Individuos
+0004-00006755 FCE 16/09/2026 vto 16/10/2026 BSJ svc=Agosto sub=23341859.30 total=28243649.75 ok=True | Individuos
+0004-00004154 FAC 16/09/2026 vto 16/10/2026 BER svc=Agosto sub=4160566.40 total=5034285.34 ok=True | Pagos
+0004-00004156 FAC 16/09/2026 vto 16/10/2026 BSC svc=Agosto sub=1468435.20 total=1776806.59 ok=True | Pagos
+0004-00006762 FCE 16/09/2026 vto 16/10/2026 BSF svc=Agosto sub=4894784.00 total=5922688.64 ok=True | Pagos
+0004-00004155 FAC 16/09/2026 vto 16/10/2026 BSJ svc=Agosto sub=1713174.40 total=2072941.02 ok=True | Pagos
+0004-00004178 FAC 11/11/2026 vto 11/12/2026 BER svc=Septiembre sub=4099918.64 total=4960901.55 ok=True | Biocatch
+0004-00004180 FAC 11/11/2026 vto 11/12/2026 BSC svc=Septiembre sub=1659490.87 total=2007983.95 ok=True | Biocatch
+0004-00006905 FCE 11/11/2026 vto 11/12/2026 BSF svc=Septiembre sub=8476419.08 total=10256467.09 ok=True | Biocatch
+0004-00004179 FAC 11/11/2026 vto 11/12/2026 BSJ svc=Septiembre sub=2033689.80 total=2460764.66 ok=True | Biocatch
+0004-00006907 FCE 11/11/2026 vto 11/12/2026 BER svc=Septiembre sub=19687739.10 total=23822164.31 ok=True | Empresas Cross/Cross utomatización/BAU OBE /COMEX
+0004-00006909 FCE 11/11/2026 vto 11/12/2026 BSC svc=Septiembre sub=5942117.62 total=7189962.32 ok=True | Empresas Cross/Cross Automatización/BAU OBE /COMEX
+0004-00006906 FCE 11/11/2026 vto 11/12/2026 BSF svc=Septiembre sub=38086826.18 total=46085059.68 ok=True | Empresas Cross/Cross Automatización/BAU OBE /COMEX
+0004-00006908 FCE 11/11/2026 vto 11/12/2026 BSJ svc=Septiembre sub=7875095.64 total=9528865.72 ok=True | EmpresasCross/Cross Automatización/BAU OBE /COMEX
+0004-00006899 FCE 11/11/2026 vto 11/12/2026 BER svc=Septiembre sub=41070000.42 total=49694700.51 ok=True | Individuos
+0004-00006901 FCE 11/11/2026 vto 11/12/2026 BSC svc=Septiembre sub=12395672.86 total=14998764.16 ok=True | Individuos
+0004-00006898 FCE 11/11/2026 vto 11/12/2026 BSF svc=Septiembre sub=79451782.63 total=96136656.98 ok=True | Individuos
+0004-00006900 FCE 11/11/2026 vto 11/12/2026 BSJ svc=Septiembre sub=16428000.17 total=19877880.21 ok=True | Individuos
+
+META (file, images, annots, pages, title, producer)
+('1409063777219389756.PDF', 2, 0, 1, None, 'PDFTron PDFNet, V5.92\n')
+('1409063777219400019.PDF', 2, 0, 1, None, 'PDFTron PDFNet, V5.92\n')
+('1409081369405199941.PDF', 2, 0, 1, None, 'PDFTron PDFNet, V5.92\n')
+('1409098961591392799.PDF', 2, 0, 1, None, 'PDFTron PDFNet, V5.92\n')
+('1409116553777533266.PDF', 2, 0, 1, None, 'PDFTron PDFNet, V5.92\n')
+('1409151738149377608.PDF', 2, 0, 1, None, 'PDFTron PDFNet, V5.92\n')
+('1409169330335666513.PDF', 2, 0, 1, None, 'PDFTron PDFNet, V5.92\n')
+('1409222106893703714.PDF', 2, 0, 1, None, 'PDFTron PDFNet, V5.92\n')
+('1409222106893789499.PDF', 2, 0, 1, None, 'PDFTron PDFNet, V5.92\n')
+('1409222106893799764.PDF', 2, 0, 1, None, 'PDFTron PDFNet, V5.92\n')
+('1409239699079833914.PDF', 2, 0, 1, None, 'PDFTron PDFNet, V5.92\n')
+('1409257291265644099.PDF', 2, 0, 1, None, 'PDFTron PDFNet, V5.92\n')
+('1409274883451836961.PDF', 2, 0, 1, None, 'PDFTron PDFNet, V5.92\n')
+('1409292475637732929.PDF', 2, 0, 1, None, 'PDFTron PDFNet, V5.92\n')
+('1409327660009970208.PDF', 2, 0, 1, None, 'PDFTron PDFNet, V5.92\n')
+('1409327660010055993.PDF', 2, 0, 1, None, 'PDFTron PDFNet, V5.92\n')
+('1424826375979092879.PDF', 2, 0, 1, None, 'PDFTron PDFNet, V5.92\n')
+('1424826375979804528.PDF', 2, 0, 1, None, 'PDFTron PDFNet, V5.92\n')
+('1424826375979985893.PDF', 2, 0, 1, None, 'PDFTron PDFNet, V5.92\n')
+('1424843968165848941.PDF', 2, 0, 1, None, 'PDFTron PDFNet, V5.92\n')
+('1424843968165989351.PDF', 2, 0, 1, None, 'PDFTron PDFNet, V5.92\n')
+('1424879152538078184.PDF', 2, 0, 1, None, 'PDFTron PDFNet, V5.92\n')
+('1424879152538119140.PDF', 2, 0, 1, None, 'PDFTron PDFNet, V5.92\n')
+('1424914336909314956.PDF', 2, 0, 1, None, 'PDFTron PDFNet, V5.92\n')
+('1424914336910167018.PDF', 2, 0, 1, None, 'PDFTron PDFNet, V5.92\n')
+('1424967113468159850.PDF', 2, 0, 1, None, 'PDFTron PDFNet, V5.92\n')
+('1425002297840430051.PDF', 2, 0, 1, None, 'PDFTron PDFNet, V5.92\n')
+('1425090258769759114.PDF', 2, 0, 1, None, 'PDFTron PDFNet, V5.92\n')

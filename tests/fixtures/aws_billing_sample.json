@@ -1,0 +1,15 @@
+{
+  "period_start": "2026-07-01",
+  "period_end": "2026-07-31",
+  "currency": "USD",
+  "lines": [
+    {"service": "Amazon Elastic Compute Cloud - Compute", "amount_usd": "1500.00"},
+    {"service": "Amazon Simple Storage Service", "amount_usd": "250.50"}
+  ],
+  "total_unblended": "1750.50",
+  "savings_total": "0",
+  "savings_breakdown": {},
+  "total": "1750.50",
+  "account_id": "123456789012",
+  "fetched_at": "2026-08-01T12:00:00+00:00"
+}

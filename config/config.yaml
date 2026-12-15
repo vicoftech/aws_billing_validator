@@ -1,0 +1,45 @@
+aws:
+  # Perfil SSO del payer (cuenta 121490076910). Antes "bsj-payer", que ya no existe localmente.
+  profile: org
+  region: us-east-1
+  # Cargos de AWS Marketplace (BILLING_ENTITY). Se incluyen siempre en el total AWS
+  # porque el proveedor los factura dentro del consolidado; aquí solo se desglosan.
+  marketplace_billing_entity: AWS Marketplace
+  # Servicios Marketplace a resaltar en el reporte (match por substring, case-insensitive).
+  marketplace_highlight_keywords:
+    - oracle
+  # Ahorros retenidos por el proveedor (tab "Savings" / descuentos SPP) que se
+  # suman al UnblendedCost para comparar contra lo facturado al consumidor.
+  savings_record_types:
+    - Solution Provider Program Discount
+    - Bundled Discount
+    - Private Rate Discount
+    - Distributor Discount
+  consolidated_invoice_keywords:
+    - aws resale
+    - servicios aws
+    - resale
+
+tolerances:
+  per_line_pct: 2.0
+  per_line_abs_usd: 5.0
+  total_pct: 1.0
+
+currency:
+  invoice_currency: USD
+  fx_source: fixed
+  fixed_rate: 1.0
+
+# Cargos del proveedor que no se comparan 1:1 contra Cost Explorer
+provider_fees:
+  keywords:
+    - management fee
+    - support fee
+    - service fee
+    - administrative fee
+    - cargo administrativo
+    - administrativo
+    - iva
+    - itbis
+    - tax
+    - impuesto

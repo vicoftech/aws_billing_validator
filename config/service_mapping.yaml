@@ -1,0 +1,58 @@
+# Alias factura -> nombre de servicio en AWS Cost Explorer
+mappings:
+  EC2:
+    - Amazon Elastic Compute Cloud
+    - Amazon Elastic Compute Cloud - Compute
+    - EC2
+    - Elastic Compute Cloud
+  S3:
+    - Amazon Simple Storage Service
+    - S3
+    - Simple Storage Service
+  RDS:
+    - Amazon Relational Database Service
+    - RDS
+  Lambda:
+    - AWS Lambda
+    - Lambda
+  CloudWatch:
+    - AmazonCloudWatch
+    - Amazon CloudWatch
+    - CloudWatch
+  VPC:
+    - Amazon Virtual Private Cloud
+    - VPC
+  Route 53:
+    - Amazon Route 53
+    - Route 53
+  DynamoDB:
+    - Amazon DynamoDB
+    - DynamoDB
+  ECS:
+    - Amazon Elastic Container Service
+    - ECS
+  EKS:
+    - Amazon Elastic Container Service for Kubernetes
+    - EKS
+  CloudFront:
+    - Amazon CloudFront
+    - CloudFront
+  SNS:
+    - Amazon Simple Notification Service
+    - SNS
+  SQS:
+    - Amazon Simple Queue Service
+    - SQS
+  KMS:
+    - AWS Key Management Service
+    - KMS
+  Secrets Manager:
+    - AWS Secrets Manager
+    - Secrets Manager
+  Elastic Load Balancing:
+    - Elastic Load Balancing
+    - ELB
+    - Amazon Elastic Load Balancing
+  Data Transfer:
+    - AWS Data Transfer
+    - Data Transfer
