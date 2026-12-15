@@ -29,7 +29,13 @@ if ($month -eq 12) { $ny = $year + 1; $nm = 1 } else { $ny = $year; $nm = $month
 $Start = '{0:0000}-{1:00}-01' -f $year, $month
 $End = '{0:0000}-{1:00}-01' -f $ny, $nm   # exclusivo, como exige Cost Explorer
 
-$Out = Join-Path $OutBase $Period
+# Ruta ABSOLUTA: los metodos .NET ([System.IO.File]) resuelven rutas relativas contra el
+# directorio del proceso, que en PowerShell NO coincide con Get-Location. Si OutBase es
+# relativo se toma respecto de la raiz del repo (padre de scripts/), no del cwd.
+if (-not [System.IO.Path]::IsPathRooted($OutBase)) {
+  $OutBase = Join-Path (Split-Path -Parent $PSScriptRoot) $OutBase
+}
+$Out = [System.IO.Path]::GetFullPath((Join-Path $OutBase $Period))
 New-Item -ItemType Directory -Force -Path $Out | Out-Null
 $Now = (Get-Date).ToUniversalTime().ToString('yyyy-MM-ddTHH:mm:ssZ')
 $Failed = New-Object System.Collections.Generic.List[string]
