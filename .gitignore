@@ -9,7 +9,7 @@ venv/
 # Datos sensibles (facturas y costos reales)
 
 data/raw/
-reports/
+
 
 # IDE
 .idea/
